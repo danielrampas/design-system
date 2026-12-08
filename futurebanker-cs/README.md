@@ -32,3 +32,5 @@ Všechna čísla ve vzorech jsou ilustrativní, kde jde o vymyšlená data, je v
 
 ## Generátor
 `_generator/` obsahuje Python skripty, které HTML vyrábějí (`layouts.py`, `onepagers.py`, `formats.py`, `katalog.py`, `logos.py`, `assets.py`, sdílené `common.py`), a `render.sh` pro PNG náhledy přes headless Chrome. Úpravy dělejte v generátoru, ne ručně v HTML. `_generator/kontrola/kontrola.py` vyrenderuje vše přes Playwright a ověří 14 pravidel (kontrast, velikosti, pásma, mezery, tokeny).
+
+Výjimka: `onepagery/OP4-rozhodnuti.html` a `OP5-pruvodce.html` (od 7. 12. 2026) jsou psané ručně, generátor je nevyrábí. Upravujte je přímo v HTML a ověřte kontrolou.
