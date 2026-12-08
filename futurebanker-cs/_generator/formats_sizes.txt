@@ -1,0 +1,9 @@
+F01a-video-modra 1280 720
+F01b-video-teal 1280 720
+F01c-video-navy 1280 720
+F02-kurz-1x1 1080 1080
+F03-pozvanka-4x5 1080 1350
+F04-email-hlavicka 1200 400
+F05-intranet-banner 1920 600
+F06-zahlavi-dokumentu 1240 200
+F07-teams-prispevek 1200 675

@@ -1,0 +1,22 @@
+<!-- @dsCard group="Dekor" height=440 width=1400 subtitle="Modrý, ocelový a tmavý; přechody podle originálů ze šablony" -->
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--font-sans)}
+.wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-6);width:1400px;height:440px;box-sizing:border-box;padding:var(--space-6)}
+.ex{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;font-size:26px;color:var(--ink-inverse)}
+.ex--muted{color:var(--ink-inverse-muted)}
+.cap{margin-top:var(--space-3)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div><div class="fb-frame ex">[Místo pro tématický obrázek]</div><div class="fb-component-label cap">Modrý · fb-frame</div></div>
+  <div><div class="fb-frame fb-frame--steel ex ex--muted">[Screenshot]</div><div class="fb-component-label cap">Ocelový · fb-frame--steel</div></div>
+  <div><div class="fb-frame fb-frame--dark ex ex--muted">[Fotografie]</div><div class="fb-component-label cap">Tmavý · fb-frame--dark</div></div>
+</div>
+</body>
+</html>

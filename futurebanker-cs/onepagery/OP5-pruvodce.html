@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OP5 Průvodce – šablona one-pageru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap">
+<style>
+/* ŠABLONA OP5 (průvodce / tahák s mapou kroků, vzor: Vzdělávání začíná business cílem, 7. 12. 2026).
+   VOICE: věcný tahák pro zadavatele, jedna strana, čte se za 2 minuty
+   IDEA: mapa cesty zadání → cíl → forma → měření; každý blok je jedna zastávka
+   PICTURE: rozcestník v záhlaví, checklist, šipkový tok, vidlička rozhodnutí, schody měření
+   COLOUR and TYPE: noční modrá + brandová modrá + jeden zelený akcent pro „minimum“; Inter
+   LAYOUT: A4 1240 × 1754, okraje 72, čtyři číslované bloky shodné s mapou */
+@page{size:1240px 1754px;margin:0}
+:root{--navy:#0b2545;--navy-2:#13315c;--blue:#2870ed;--blue-ink:#135ee2;--blue-soft:#eaf1fe;--green:#09786a;--green-soft:#e3f4f1;
+--ink:#0d1b2a;--ink-2:#44576a;--ink-3:#5f6f80;--line:#d9e1ea;--paper:#f4f7fb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#dfe6ee}
+body{font-family:"Inter",system-ui,"Segoe UI",Arial,sans-serif;font-feature-settings:"cv11","ss03";color:var(--ink);-webkit-font-smoothing:antialiased}
+.wrap{width:1240px;margin:0 auto;transform-origin:top left}
+.a4{width:1240px;height:1754px;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.num{font-feature-settings:"tnum"}
+
+/* Záhlaví */
+.hero{flex:none;background:var(--navy);color:#fff;padding:30px 72px 22px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-180px;top:-220px;width:560px;height:560px;border-radius:50%;background:var(--navy-2)}
+.hero>*{position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center}
+.pill{font-size:18px;font-weight:600;background:var(--blue);color:#fff;border-radius:999px;padding:7px 16px}
+.org{font-size:18px;font-weight:500;color:#b9c7da}
+h1{font-size:62px;line-height:1.04;font-weight:800;letter-spacing:-.035em;margin-top:22px;max-width:900px}
+.lead{font-size:23px;line-height:1.45;color:#c9d5e5;margin-top:12px;max-width:860px}
+.map{display:grid;grid-template-columns:repeat(4,1fr);margin-top:20px;position:relative}
+.map::before{content:"";position:absolute;left:24px;right:calc(25% - 24px);top:23px;height:2px;background:#3d5c86}
+.stop{position:relative;padding-right:16px}
+.dot{width:48px;height:48px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:22px;font-weight:800}
+.stop b{display:block;font-size:22px;font-weight:700;margin-top:12px}
+.stop span{display:block;font-size:18px;color:#b9c7da;margin-top:2px}
+
+/* Bloky */
+.body{padding:0 72px;display:flex;flex-direction:column;flex:1}
+.blk{margin-top:16px}
+.hd{display:flex;align-items:center;gap:16px}
+.hd .dot{width:40px;height:40px;font-size:19px;background:var(--navy);color:#fff;flex:none}
+h2{font-size:28px;line-height:1.2;font-weight:700;letter-spacing:-.015em}
+.sub{font-size:19px;color:var(--ink-3);margin-left:auto;white-space:nowrap}
+
+/* 1 checklist */
+.check{display:grid;grid-template-columns:1fr 1fr;column-gap:40px;margin-top:16px}
+.ci{display:flex;align-items:center;gap:14px;padding:7px 0;border-bottom:1px solid var(--line);font-size:21px;font-weight:500}
+.box{width:24px;height:24px;border:2px solid var(--ink-3);border-radius:5px;flex:none}
+.key{margin-left:auto;font-size:18px;font-weight:700;color:var(--blue-ink);background:var(--blue-soft);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.quote{margin-top:12px;font-size:20px;color:var(--ink-2)}
+.quote b{color:var(--ink);font-weight:600}
+
+/* 2 tok */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:16px}
+.fs{background:var(--paper);padding:10px 30px 10px 22px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%,18px 50%)}
+.fs:first-child{clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%);padding-left:20px}
+.fs.on{background:var(--blue);color:#fff}
+.fs small{display:block;font-size:18px;font-weight:700;opacity:.75}
+.fs b{display:block;font-size:22px;font-weight:700;margin-top:2px}
+.fs span{display:block;font-size:18px;line-height:1.35;margin-top:4px;color:var(--ink-2)}
+.fs.on span{color:#fff}
+.ctrl{display:flex;gap:12px;align-items:baseline;margin-top:14px;font-size:20px;color:var(--ink-2)}
+.ctrl b{color:var(--ink);font-weight:700;white-space:nowrap}
+
+/* 3 kdo co dělá */
+.fork{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-top:16px;position:relative}
+.fq{grid-column:1/3;justify-self:center;font-size:20px;font-weight:600;border:2px solid var(--ink);border-radius:999px;padding:6px 22px;background:#fff;position:relative;z-index:1}
+.fork svg{grid-column:1/3;width:100%;height:14px;display:block}
+.opt{border-radius:10px;padding:14px 22px 16px;background:var(--blue-soft);display:flex;flex-direction:column}
+.opt.go{background:var(--green-soft)}
+.opt .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.opt small{font-size:18px;font-weight:800;letter-spacing:.06em;color:var(--blue-ink)}
+.opt.go small{color:var(--green)}
+.who{font-size:18px;font-weight:700;border-radius:999px;padding:4px 12px;background:var(--blue-ink);color:#fff;white-space:nowrap}
+.opt.go .who{background:var(--green)}
+.opt b{display:block;font-size:23px;font-weight:700;margin-top:6px}
+.opt p{font-size:19px;line-height:1.4;color:var(--ink-2);margin-top:4px}
+.edge{font-size:19px;color:var(--ink-2);margin-top:8px}
+.edge b{color:var(--ink)}
+.mgr{margin-top:12px;padding:16px 24px 18px;background:var(--green);color:#fff;border-radius:12px}
+.mgr small{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:700;letter-spacing:.06em;color:#fff}
+.mgr b{display:block;font-size:28px;line-height:1.15;font-weight:800;letter-spacing:-.01em;margin-top:4px}
+.chain{display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px;margin-top:12px}
+.lk{position:relative;background:rgba(255,255,255,.13);border-radius:8px;padding:9px 16px 10px}
+.lk:not(:last-child)::after{content:"";position:absolute;right:-18px;top:50%;width:10px;height:10px;border-top:2.5px solid #bfe9e1;border-right:2.5px solid #bfe9e1;transform:translateY(-50%) rotate(45deg)}
+.lk em{display:block;font-style:normal;font-size:18px;font-weight:700;letter-spacing:.04em;color:#fff}
+.lk span{display:block;font-size:18px;font-weight:600;margin-top:1px}
+.lk.end{background:#fff;color:var(--green)}
+.lk.end em{color:var(--green)}
+
+/* 4 schody */
+.cap{font-size:19px;color:var(--ink-2);margin-top:14px}
+.cap b{color:var(--ink)}
+.stairs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:end;margin-top:14px}
+.st{display:flex;flex-direction:column}
+.st .tx{padding:0 6px 10px 2px}
+.st .lv{display:block;font-size:18px;font-weight:700;color:var(--ink-3)}
+.st b{display:block;font-size:22px;font-weight:700;margin-top:1px}
+.st p{font-size:18px;line-height:1.36;color:var(--ink-2);margin-top:3px}
+.st .bar{background:#c9d6e6;border-radius:8px 8px 0 0}
+.st:nth-child(1) .bar{height:6px}.st:nth-child(2) .bar{height:16px}.st:nth-child(3) .bar{height:26px}.st:nth-child(4) .bar{height:36px}
+.st.min .lv,.st.min b{color:var(--green)}
+.st.min .bar{background:var(--green)}
+.axis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;border-top:2px solid var(--ink);padding-top:8px}
+.axis span{font-size:18px;font-weight:600;color:var(--ink-2)}
+.axis .m{color:var(--green)}
+
+/* Výzva a patička */
+.cta{margin-top:auto;background:var(--blue);color:#fff;border-radius:12px;padding:15px 28px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.cta .ic{width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.cta b{display:block;font-size:18px;font-weight:700;color:#fff}
+.cta p{font-size:22px;line-height:1.4;font-weight:600;margin-top:2px}
+.ft{display:flex;justify-content:space-between;gap:24px;font-size:18px;color:var(--ink-3);padding:9px 0 12px}
+
+@media print{html{background:#fff}.wrap{transform:none!important;margin:0}}
+</style></head><body>
+<div class="wrap" id="w"><main class="a4">
+<header class="hero">
+ <div class="top"><span class="pill">Tahák pro business partnery</span><span class="org">Retail Learning &amp; Development</span></div>
+ <h1>Vzdělávání začíná business cílem, ne&nbsp;formátem</h1>
+ <p class="lead">Nejdřív co se má změnit v&nbsp;businessu, pak chování lidí. Formát až nakonec.</p>
+ <nav class="map" aria-label="Čtyři kroky">
+  <div class="stop"><div class="dot">1</div><b>Zadání</b><span>šest otázek</span></div>
+  <div class="stop"><div class="dot">2</div><b>Cíl</b><span>od cíle k&nbsp;obsahu</span></div>
+  <div class="stop"><div class="dot">3</div><b>Kdo co dělá</b><span>znát, nebo umět</span></div>
+  <div class="stop"><div class="dot">4</div><b>Měření</b><span>čtyři úrovně</span></div>
+ </nav>
+</header>
+
+<div class="body">
+ <section class="blk">
+  <div class="hd"><div class="dot">1</div><h2>Než cokoli navrhneme, projdeme spolu šest otázek</h2></div>
+  <div class="check">
+   <div class="ci"><span class="box"></span>Jaký je současný stav?</div>
+   <div class="ci"><span class="box"></span>Jaké chování se má u&nbsp;lidí změnit?</div>
+   <div class="ci"><span class="box"></span>Jak poznáte úspěch?<span class="key">klíčová</span></div>
+   <div class="ci"><span class="box"></span>Z&nbsp;jakých dat vycházíte?<span class="key">klíčová</span></div>
+   <div class="ci"><span class="box"></span>V&nbsp;čem je problém?</div>
+   <div class="ci"><span class="box"></span>Proč to vyřeší právě vzdělávání?</div>
+  </div>
+  <p class="quote"><b>„Potřebujeme e-learning“</b> nebo <b>„chceme plošný trénink“</b> je pro nás začátek rozhovoru, ne&nbsp;zadání.</p>
+ </section>
+
+ <section class="blk">
+  <div class="hd"><div class="dot">2</div><h2>Od cíle k&nbsp;obsahu, ne&nbsp;naopak</h2></div>
+  <div class="flow">
+   <div class="fs on"><small>Krok 1</small><b>Business cíl</b><span>Určíme, jaký dopad nebo číslo chceme vidět</span></div>
+   <div class="fs"><small>Krok 2</small><b>Změna chování</b><span>Popíšeme, v&nbsp;čem se má chování lidí změnit</span></div>
+   <div class="fs"><small>Krok 3</small><b>Trénink</b><span>Trénujeme, jak to použít v&nbsp;praxi</span></div>
+   <div class="fs"><small>Krok 4</small><b>Informace</b><span>Dodáme informace, které k&nbsp;tomu potřebují</span></div>
+  </div>
+  <p class="ctrl"><b>Kontrola u kroku 2:</b><span>Proč to lidé teď nedělají? Je to opravdu problém znalostí?</span></p>
+ </section>
+
+ <section class="blk">
+  <div class="hd"><div class="dot">3</div><h2>Znalost stačí předat, dovednost potřebuje vzdělávací cestu</h2></div>
+  <div class="fork">
+   <p class="fq">Stačí, aby to bankéř věděl, nebo to má umět použít?</p>
+   <svg viewBox="0 0 1096 22" preserveAspectRatio="none" aria-hidden="true"><path d="M548 0 V8 H266 V22 M548 8 H830 V22" fill="none" stroke="#0d1b2a" stroke-width="2"/></svg>
+   <div class="opt"><div class="row"><small>ZNÁT</small><span class="who">Komunikace</span></div><b>Informace a&nbsp;novinky do&nbsp;interní komunikace</b><p>Změna produktu, procesu nebo pravidla. Stačí ji vědět a&nbsp;pochopit.</p></div>
+   <div class="opt go"><div class="row"><small>UMĚT</small><span class="who">Vzdělávání</span></div><b>Dovednost s&nbsp;nácvikem a&nbsp;zpětnou vazbou</b><p>Trénink, webinář, roleplay s&nbsp;AI koučem. Musí to umět použít s&nbsp;klientem.</p></div>
+  </div>
+  <div class="mgr">
+   <small><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="#bfe9e1" stroke-width="2.4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="#bfe9e1" stroke-width="2.4" stroke-linecap="round"/></svg>PRINCIP</small>
+   <b>Nácvik dodáme my, návyk vzniká s&nbsp;manažerem</b>
+   <div class="chain">
+    <div class="lk"><em>TÝM VZDĚLÁVÁNÍ</em><span>Nácvik pro bankéře i&nbsp;manažera</span></div>
+    <div class="lk"><em>MANAŽER</em><span>Cíl, náslech, zpětná vazba</span></div>
+    <div class="lk end"><em>BANKÉŘ</em><span>Používá dovednost u&nbsp;klienta</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="blk">
+  <div class="hd"><div class="dot">4</div><h2>Po vzdělávací aktivitě měříme úspěch na čtyřech úrovních</h2></div>
+  <div class="stairs">
+   <div class="st"><div class="tx"><span class="lv">Úroveň 1</span><b>Reakce</b><p>Krátký dotazník, NPS, hodnocení v&nbsp;LMS</p></div><div class="bar"></div></div>
+   <div class="st"><div class="tx"><span class="lv">Úroveň 2</span><b>Učení</b><p>Test, kvíz, roleplay s&nbsp;hodnocením, předvedení</p></div><div class="bar"></div></div>
+   <div class="st min"><div class="tx"><span class="lv">Úroveň 3 · minimum</span><b>Chování</b><p>Změnu řídí manažer: náslech, zpětná vazba, data z&nbsp;CRM</p></div><div class="bar"></div></div>
+   <div class="st"><div class="tx"><span class="lv">Úroveň 4</span><b>Výsledky</b><p>KPI: prodeje, chybovost, doba zapracování</p></div><div class="bar"></div></div>
+  </div>
+  <div class="axis"><span>hned po aktivitě</span><span>na konci aktivity</span><span class="m">za 1–3 měsíce</span><span>za 3–6 měsíců</span></div>
+  <p class="cap"><b>Jak to číst:</b> plánujeme od úrovně 4, měříme od úrovně 1. U&nbsp;dovedností měříme aspoň úroveň 3.</p>
+ </section>
+
+ <div class="cta" style="margin-top:12px">
+  <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8" fill="none" stroke="#2870ed" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9" fill="none" stroke="#2870ed" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+  <div><b>Na první schůzku</b><p>Přineste odpovědi na šest otázek. Hlavně jak poznáte úspěch a&nbsp;z&nbsp;jakých dat vycházíte.</p></div>
+ </div>
+ <footer class="ft"><span>Zdroj: [doplnit zdroj a datum stavu]</span><span>Interní</span></footer>
+</div>
+</main></div>
+<script>{const w=document.getElementById("w");const fit=()=>{const k=Math.min(1,(document.documentElement.clientWidth-16)/1240);w.style.transform=k<1?`scale(${k})`:"";w.style.marginLeft=k<1?"8px":"auto";document.body.style.height=k<1?(1754*k+16)+"px":"";};addEventListener("resize",fit);fit();}</script>
+</body></html>

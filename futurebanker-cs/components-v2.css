@@ -1,0 +1,262 @@
+/* FutureBanker v2 (MAIN) — komponenty. Pravidla R1–R10 v GUIDE.md. Vyžaduje tokens-v2.css. Prefix c- = komponenta, s- = kostra slidu. */
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:var(--font);font-feature-settings:var(--ff);font-optical-sizing:auto;color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,p,ul,ol,figure,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+img{display:block}
+
+/* ---------- Kostra slidu ---------- */
+.slide{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--white);padding:var(--top) var(--margin) var(--bottom);display:flex;flex-direction:column;--sec:var(--blue);--sec-text:var(--blue-text);--sec-shape:var(--blue-shape);--sec-soft:var(--blue-soft)}
+.sec-teal{--sec:var(--teal);--sec-text:var(--teal-text);--sec-shape:var(--teal-shape);--sec-soft:var(--teal-soft)}
+.sec-navy{--sec:var(--navy);--sec-text:var(--navy-text);--sec-shape:var(--navy-shape);--sec-soft:var(--navy-soft)}
+.s-body{flex:1;min-height:0;margin-top:56px;display:flex;flex-direction:column}
+.s-foot{display:flex;justify-content:space-between;align-items:baseline;gap:48px;margin-top:28px;font:var(--t-meta);font-weight:400;color:var(--ink-3)}
+.s-foot b{font-weight:600;color:var(--ink-2)}
+.ex{font-weight:600;color:var(--signal)}              /* štítek „Ukázková data“ */
+.grid12{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gutter)}
+.mt-auto{margin-top:auto}
+.mt-1{margin-top:var(--s1)}.mt-2{margin-top:var(--s2)}.mt-3{margin-top:var(--s3)}.mt-4{margin-top:var(--s4)}.mt-5{margin-top:var(--s5)}.mt-6{margin-top:var(--s6)}.mt-8{margin-top:var(--s8)}.mt-10{margin-top:var(--s10)}.mt-12{margin-top:var(--s12)}
+.ta-r{text-align:right}
+.s-stack{display:flex;flex-direction:column}          /* sloupec s kostrou slidu (kicker, titulek, tělo, patička) */
+.s-pad{padding:var(--top) var(--margin) var(--bottom)} /* panel přes celou výšku v dělených slidech */
+
+/* Barevné pole */
+.field{background:var(--sec);color:var(--white)}
+.field .c-kicker{color:var(--white)} .field .c-kicker::before{background:var(--white)}
+.field .c-lead,.field .s-foot{color:var(--white)}
+.field-blue{--sec:var(--blue);--sec-shape:var(--blue-shape)}
+.field-teal{--sec:var(--teal);--sec-shape:var(--teal-shape)}
+.field-navy{--sec:var(--navy);--sec-shape:var(--navy-shape)}
+
+/* ---------- Typografie ---------- */
+.c-kicker{display:flex;align-items:center;gap:var(--s2);font:var(--t-meta);color:var(--ink-2);letter-spacing:.005em}
+.c-kicker::before{content:"";width:16px;height:16px;border-radius:var(--r-sm);background:var(--sec);flex:none}
+.c-title{font:var(--t-title);letter-spacing:-.022em;margin-top:24px;max-width:1440px;text-wrap:balance}
+.slide>.c-title,.s-stack>.c-title{min-height:2.16em} /* pevné pásmo titulku: 2 řádky, tělo začíná vždy na y 330 */
+.c-title--s{font:var(--t-title-s);letter-spacing:-.02em}
+.c-cover{font:var(--t-cover);letter-spacing:-.035em;text-wrap:balance}
+.c-section{font:var(--t-section);letter-spacing:-.038em;text-wrap:balance}
+.c-display{font:var(--t-display);letter-spacing:-.04em;text-wrap:balance}
+.c-hero-n{font:var(--t-hero);letter-spacing:-.055em;font-feature-settings:var(--ff-num);color:var(--sec-text)}
+.c-h3{font:var(--t-h3);letter-spacing:-.015em}
+.c-h4{font:var(--t-h4);letter-spacing:-.01em}
+.c-lead{font:var(--t-lead);color:var(--ink-2);text-wrap:pretty}
+.c-body{font:var(--t-body);text-wrap:pretty}
+.c-small{font:var(--t-small);color:var(--ink-2);text-wrap:pretty}
+.c-meta{font:var(--t-meta);color:var(--ink-3)}
+.tx-sec{color:var(--sec-text)}
+.num{font-feature-settings:var(--ff-num)}
+
+/* ---------- Linky ---------- */
+
+/* ---------- KPI ---------- */
+.c-kpis{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border-top:2px solid var(--ink)}
+.c-kpi{padding:var(--s5) var(--s5) 0 0}
+.c-kpi+.c-kpi{padding-left:40px;border-left:1px solid var(--line)}
+.c-kpi__v{font:var(--t-kpi);letter-spacing:-.045em;font-feature-settings:var(--ff-num);white-space:nowrap}
+.c-kpi__v small{font-size:.46em;letter-spacing:-.01em;margin-left:.12em;font-weight:600}
+.c-kpi__l{font:var(--t-label);margin-top:24px}
+.c-kpi__n{font:var(--t-small);color:var(--ink-2);margin-top:8px}
+.c-kpi--focus .c-kpi__v{color:var(--sec-text)}
+.c-kpi--s .c-kpi__v{font:var(--t-kpi-s);letter-spacing:-.035em}
+
+/* ---------- Lišta závěru ---------- */
+.c-action{display:flex;align-items:baseline;gap:32px;background:var(--paper);border-radius:var(--r-md);padding:28px 40px}
+.c-action b{font:var(--t-label);font-weight:700;color:var(--teal-text);white-space:nowrap}
+.c-action span{font:var(--t-body)}
+.c-action--caution{background:var(--signal-soft)} .c-action--caution b{color:var(--signal)}
+
+/* ---------- Seznamy ---------- */
+.c-list>li{font:var(--t-body);padding:20px 0;border-bottom:1px solid var(--line)}
+.c-list>li:first-child{border-top:1px solid var(--line)}
+.c-list--s>li{font:var(--t-small);padding:16px 0}
+.c-nlist{counter-reset:n}
+.c-nlist>li{counter-increment:n;display:grid;grid-template-columns:88px 1fr;gap:var(--s2);padding:var(--s3) 0;border-bottom:1px solid var(--line);align-items:baseline}
+.c-nlist>li:first-child{border-top:2px solid var(--ink)}
+.c-nlist>li::before{content:counter(n,decimal-leading-zero);font:var(--t-label);color:var(--sec-text);font-feature-settings:var(--ff-num)}
+.c-nlist h4{font:var(--t-h4)} .c-nlist p{font:var(--t-small);color:var(--ink-2);margin-top:var(--s1)}
+.c-bullets>li{font:var(--t-body);padding-left:var(--s5);position:relative;margin-bottom:var(--s2)}
+.c-bullets>li::before{content:"";position:absolute;left:4px;top:.62em;width:12px;height:12px;border-radius:2px;background:var(--sec)}
+
+/* ---------- Sloupce ---------- */
+.c-cols{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:var(--s6)}
+.c-col{border-top:2px solid var(--ink);padding-top:28px}
+.c-col .c-meta{margin-bottom:16px}
+.c-col h3{font:var(--t-h3);letter-spacing:-.015em}
+.c-col p{font:var(--t-small);color:var(--ink-2);margin-top:16px}
+
+/* ---------- Proces ---------- */
+.c-steps{display:grid;grid-template-columns:repeat(var(--n,5),1fr);gap:var(--s4)}
+.c-step{border-top:4px solid var(--line);padding-top:28px}
+.c-step.is-done{border-top-color:var(--ink)}
+.c-step.is-now{border-top-color:var(--sec)}
+.c-step__n{font:var(--t-meta);color:var(--ink-3);font-feature-settings:var(--ff-num)}
+.c-step.is-now .c-step__n{color:var(--sec-text)}
+.c-step h4{font:var(--t-h4);margin-top:20px} .c-step p{font:var(--t-small);color:var(--ink-2);margin-top:var(--s1)}
+.c-step__m{font:var(--t-meta);color:var(--ink-3);margin-top:20px}
+.c-step.is-now .c-step__m{color:var(--sec-text)}
+
+/* ---------- Časová osa ---------- */
+.c-tl{position:relative;display:grid;grid-template-columns:repeat(var(--n,5),1fr)}
+.c-tl::before{content:"";position:absolute;left:0;right:0;top:73px;height:2px;background:var(--line-2)}
+.c-tl__i{position:relative;padding-right:32px}
+.c-tl__d{font:var(--t-label);height:48px;font-feature-settings:var(--ff-num)}
+.c-tl__dot{width:20px;height:20px;border-radius:50%;background:var(--white);border:3px solid var(--ink-2);margin:var(--s2) 0 var(--s4);position:relative;z-index:1}
+.c-tl__i.is-done .c-tl__dot{background:var(--ink-2)}
+.c-tl__i.is-now .c-tl__dot{background:var(--sec);border-color:var(--sec);box-shadow:0 0 0 8px var(--sec-soft)}
+.c-tl__i.is-now .c-tl__d{color:var(--sec-text)}
+.c-tl h4{font:var(--t-h4)} .c-tl p{font:var(--t-small);color:var(--ink-2);margin-top:8px}
+
+/* ---------- Tabulka ---------- */
+.c-table{width:100%;border-collapse:collapse;font-feature-settings:var(--ff-num)}
+.c-table th{font:var(--t-meta);color:var(--ink-2);text-align:left;padding:0 24px 16px 0;border-bottom:2px solid var(--ink);vertical-align:bottom}
+.c-table td{font:var(--t-body);padding:var(--s3) var(--s3) var(--s3) 0;border-bottom:1px solid var(--line);vertical-align:top}
+.c-table td:first-child{font-weight:600}
+.c-table .r{text-align:right} .c-table th.r{text-align:right}
+.c-table tr.is-focus td{color:var(--sec-text);font-weight:600}
+.c-table td.c,.c-table th.c{text-align:center}
+
+/* ---------- Štítek / status ---------- */
+.c-chip{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:var(--r-sm);font:var(--t-meta);background:var(--paper);color:var(--ink-2);white-space:nowrap}
+.c-chip--info{background:var(--blue-soft);color:var(--blue-text)}
+.c-chip--ok{background:var(--teal-soft);color:var(--teal-text)}
+.c-chip--warn{background:var(--signal-soft);color:var(--signal)}
+.c-chip--solid{background:var(--sec);color:var(--white)}
+.field .c-chip{background:var(--white);color:var(--sec)}
+
+/* ---------- Ikona ---------- */
+/* Ikony = inline SVG ze sady assets/Ikony, barva přes currentColor (generátor: ICO()). */
+.c-ico{display:inline-block;width:56px;height:56px;flex:none;fill:currentColor}
+.c-ico [stroke]{stroke:currentColor}
+.c-ico--s{width:40px;height:40px}
+.c-ico-tile{width:96px;height:96px;border-radius:var(--r-md);background:var(--sec-soft);color:var(--sec-text);display:grid;place-items:center;flex:none}
+.c-ico-row{display:grid;grid-template-columns:96px 1fr;gap:var(--s4);align-items:start;padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+
+/* ---------- Tvary George ---------- */
+.sh{position:absolute;background:var(--sec-shape)}
+.sh-circle{border-radius:50%}
+.sh-pill{border-radius:9999px}
+.sh-q-tl{border-top-left-radius:100%} .sh-q-tr{border-top-right-radius:100%} .sh-q-bl{border-bottom-left-radius:100%} .sh-q-br{border-bottom-right-radius:100%}
+.sh-half-t{border-radius:9999px 9999px 0 0} .sh-half-l{border-radius:9999px 0 0 9999px}
+.sh-sq{border-radius:24px}
+
+/* ---------- Panel ilustrace (pole + tvar + 3D objekt) ---------- */
+.c-illu{position:relative;overflow:hidden;background:var(--sec);border-radius:var(--r-md)}
+.c-illu>img.obj{position:absolute;z-index:2}
+.c-illu--bleed{border-radius:0}
+
+/* ---------- Foto rámeček ---------- */
+.c-photo{position:relative;overflow:hidden;border-radius:var(--r-md);background:var(--paper-2);display:grid;place-items:center;color:var(--ink-2);font:var(--t-meta)}
+.c-photo img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.c-photo .tab{position:absolute;left:0;bottom:0;width:180px;height:180px;background:var(--sec);border-top-right-radius:100%;z-index:2}
+
+/* ---------- Citát ---------- */
+.c-quote blockquote{font:var(--t-quote);letter-spacing:-.02em;text-wrap:balance}
+.c-quote::before{content:"";display:block;width:96px;height:8px;background:var(--sec);margin-bottom:48px}
+.c-quote figcaption{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font:var(--t-small);color:var(--ink-2);display:inline-block;min-width:520px}
+.c-quote figcaption b{display:block;color:var(--ink);font-weight:600}
+
+/* ---------- Srovnání A / B ---------- */
+.c-compare{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8)}
+.c-compare__h{display:flex;align-items:center;gap:24px;padding-bottom:24px;border-bottom:2px solid var(--ink)}
+.c-letter{width:64px;height:64px;border-radius:var(--r-sm);background:var(--paper);color:var(--ink);display:grid;place-items:center;font:var(--t-h4);line-height:1;flex:none}
+.c-letter--on{background:var(--sec);color:var(--white)}
+.c-compare__h h3{font:var(--t-h3)}
+/* Plus/minus seznam: sdílí Srovnání A/B a Varianty rozhodnutí */
+.c-compare li,.c-opt li{display:grid;grid-template-columns:44px 1fr;gap:12px;font:var(--t-body);padding:20px 0;border-bottom:1px solid var(--line)}
+.c-compare li::before,.c-opt li::before{font-weight:700}
+.c-compare li.p::before,.c-opt li.p::before{content:"+";color:var(--teal-text)}
+.c-compare li.m::before,.c-opt li.m::before{content:"\2212";color:var(--signal)}
+
+/* ---------- Ano / Ne ---------- */
+.c-dodont{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8)}
+.c-dd__h{display:flex;align-items:center;gap:16px;font:var(--t-h4);margin-bottom:24px}
+.c-dd--yes .c-dd__h{color:var(--teal-text)} .c-dd--no .c-dd__h{color:var(--signal)}
+.c-dd__ex{border:1px solid var(--line);border-radius:var(--r-md);padding:44px 48px;font:var(--t-h3);font-weight:500;line-height:1.35;min-height:300px}
+.c-dd--yes .c-dd__ex{border-color:var(--teal-text);border-width:2px}
+.c-dd__why{font:var(--t-small);color:var(--ink-2);margin-top:20px}
+
+/* ---------- Kvíz ---------- */
+.c-quiz{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3) var(--s6)}
+.c-quiz li{display:grid;grid-template-columns:72px 1fr;gap:28px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.c-quiz .c-letter{width:72px;height:72px}
+.c-quiz span{font:var(--t-lead);font-weight:500}
+/* Kvíz má dva slidy: otázka (bez stavu) → řešení (.is-reveal). Správná odpověď plné písmeno, ostatní ztlumené (ink-3, 5,3:1). */
+.c-quiz.is-reveal li.is-correct .c-letter{background:var(--teal);color:var(--white)}
+.c-quiz.is-reveal li:not(.is-correct) span{color:var(--ink-3)}
+.c-quiz.is-reveal li:not(.is-correct) .c-letter{color:var(--ink-3)}
+
+/* ---------- Modelový rozhovor ---------- */
+.c-dialog>div{display:grid;grid-template-columns:200px 1fr 440px;gap:var(--s4);padding:var(--s3) 0;border-bottom:1px solid var(--line);align-items:baseline}
+.c-dialog>div:first-child{border-top:2px solid var(--ink)}
+.c-dialog .who{font:var(--t-meta);color:var(--ink-3)}
+.c-dialog .who.b{color:var(--teal-text)}
+.c-dialog .say{font:var(--t-body)}
+.c-dialog .note{font:var(--t-small);color:var(--ink-2)}
+.c-dialog .is-key{background:var(--teal-soft);border-radius:var(--r-md);border-bottom-color:transparent;padding-left:24px;padding-right:24px;margin:0 -24px}
+.c-dialog .is-key .note{color:var(--teal-text);font-weight:600}
+
+/* ---------- Trychtýř (Funnel) ----------
+   Řádky: číslo | popisek + pruh. Šířka pruhu = --n / --max (nastavte na .c-funnel).
+   Pruhy min. 3:1 proti bílé: ostatní --chart-rest (3,3:1), sledovaný krok barva sekce, s výhradou signál. */
+.c-funnel{--max:100;display:flex;flex-direction:column;border-top:2px solid var(--ink)}
+.c-funnel__row{flex:1;display:grid;grid-template-columns:240px 1fr;column-gap:var(--s3);align-items:center;padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.c-funnel__row:last-child{border-bottom:0}
+.c-funnel__v{font:var(--t-kpi-s);letter-spacing:-.035em;font-feature-settings:var(--ff-num)}
+.c-funnel__l{font:var(--t-label);display:flex;justify-content:space-between;gap:var(--s3)}
+.c-funnel__l em{font:var(--t-meta);font-style:normal;color:var(--ink-3);font-feature-settings:var(--ff-num)} /* volitelný převod z předchozího kroku */
+.c-funnel__bar{height:var(--s4);margin-top:var(--s1);border-radius:var(--r-sm);background:var(--chart-rest);width:calc(var(--n) / var(--max) * 100%)}
+.c-funnel__row.is-focus .c-funnel__bar{background:var(--sec)}
+.c-funnel__row.is-caution .c-funnel__bar{background:var(--signal)}
+.c-funnel__row.is-caution .c-funnel__v{color:var(--signal)}
+
+/* ---------- Hero metrika (HeroMetric) ----------
+   Jedno číslo, které nese závěr slidu. Stav --caution = hodnota s výhradou (signál + štítek).
+   Volitelně __goal: pruh hodnota vs. cíl (stopa = linka, ne dekor). */
+.c-hero{display:flex;flex-direction:column;border-top:2px solid var(--ink);padding-top:var(--s5)}
+.c-hero__v{font:var(--t-display);font-weight:600;letter-spacing:-.045em;font-feature-settings:var(--ff-num);color:var(--sec-text);white-space:nowrap}
+.c-hero__v small{font-size:.5em;letter-spacing:-.01em;margin-left:.08em}
+.c-hero__l{font:var(--t-label);margin-top:var(--s3)}
+.c-hero__n{font:var(--t-small);color:var(--ink-2);margin-top:var(--s1)}
+.c-hero__goal{position:relative;height:var(--s2);margin-top:var(--s4);background:var(--paper-2);border-radius:var(--r-sm)}
+.c-hero__goal i{position:absolute;left:0;top:0;bottom:0;width:var(--v);background:var(--sec);border-radius:var(--r-sm)}
+.c-hero__goal b{position:absolute;left:var(--t);top:-8px;bottom:-8px;width:3px;background:var(--ink)}
+.c-hero .c-chip{align-self:flex-start;margin-top:auto}
+.c-hero--caution .c-hero__v{color:var(--signal)}
+.c-hero--caution .c-hero__goal i{background:var(--signal)}
+
+/* ---------- Varianty rozhodnutí (DecisionOptions) ----------
+   2–3 varianty A/B/C. Doporučená: .is-rec (plné písmeno v barvě sekce, štítek „Doporučeno“, plocha paper).
+   Stav celého návrhu nese .s-status vpravo nahoře v pásmu kickeru, aby se titulek neposouval. */
+.c-options{display:grid;grid-template-columns:repeat(var(--n,3),1fr);column-gap:var(--s6)}
+.c-opt{display:flex;flex-direction:column;border-top:2px solid var(--ink);padding:var(--s4) var(--s4) 0}
+.c-opt.is-rec{background:var(--paper);border-top-color:var(--sec);box-shadow:inset 0 2px 0 var(--sec);border-radius:0 0 var(--r-md) var(--r-md)} /* 4 px vizuálně, 2 px v toku: obsah sedí s A a C */
+.c-opt__top{display:flex;align-items:center;gap:var(--s2);height:64px}
+.c-opt.is-rec .c-letter{background:var(--sec);color:var(--white)}
+.c-opt__t{font:var(--t-h3);letter-spacing:-.015em;margin-top:var(--s2);padding-bottom:var(--s2);border-bottom:2px solid var(--ink)}
+.c-opt li{padding:12px 0}
+.c-opt li:last-child{border-bottom:0}
+.c-opt__facts{margin-top:auto;padding:var(--s2) 0 var(--s3);font:var(--t-label);border-top:1px solid var(--ink)}
+.s-status{position:absolute;right:var(--margin);top:56px}  /* štítek stavu v pásmu kickeru */
+
+/* ---------- Úkol / cvičení ---------- */
+.c-task{display:grid;grid-template-columns:1fr 520px;gap:var(--s10)}
+.c-props>div{display:grid;grid-template-columns:160px 1fr;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--line);align-items:baseline}
+.c-props>div:first-child{border-top:2px solid var(--ink)}
+.c-props dt{font:var(--t-meta);color:var(--ink-3)} .c-props dd{margin:0;font:var(--t-label)}
+
+/* ---------- Karta (jediná povolená, pro seskupení) ---------- */
+.c-card{background:var(--paper);border-radius:var(--r-md);padding:var(--s5)}
+
+/* ---------- Graf ---------- */
+.c-legend{display:flex;gap:32px;font:var(--t-meta);font-weight:400;color:var(--ink-2);margin-bottom:24px}
+.c-legend i{display:inline-block;width:20px;height:20px;border-radius:4px;margin-right:12px;vertical-align:-3px}
+
+/* ---------- Logo ---------- */
+.c-lockup{display:flex;align-items:center;gap:40px}
+.c-lockup .div{width:2px;align-self:stretch;background:rgba(255,255,255,.5)}
+
+/* ---------- Mřížka (pomůcka) ---------- */
+.dbg-grid{position:absolute;inset:0 var(--margin);display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gutter);pointer-events:none;z-index:50}
+.dbg-grid i{background:rgba(40,112,237,.07);border-left:1px solid rgba(40,112,237,.25);border-right:1px solid rgba(40,112,237,.25)}

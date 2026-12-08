@@ -1,0 +1,46 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--ground)}
+.cv{position:relative;width:960px;height:288px;background:var(--ground);overflow:hidden;font-family:var(--font-sans)}
+.cv svg{position:absolute;left:0;top:0}
+.navy{fill:var(--navy-500)}
+.blue{fill:var(--blue-400)}
+.teal{fill:var(--teal-500)}
+.orange{fill:var(--orange-400)}
+.tint{fill:var(--surface-raised)}
+.cut{stroke:var(--ground);stroke-width:2}
+.cv h1{position:absolute;left:48px;top:168px;margin:0;font-size:64px;line-height:.95;font-weight:800;letter-spacing:-.025em;color:var(--ink)}
+.cv p{position:absolute;left:48px;top:244px;margin:0;max-width:440px;font-size:14px;color:var(--ink-muted)}
+</style>
+</head>
+<body>
+<div class="cv">
+  <!--
+    blocks: navy-500 160×96, blue-400 288×96, teal-500 256×96, orange-400 112×96, surface-raised 48×96 (space-6 wide relief); all 96 = space-12 tall
+    arrangement: top-band skeleton (name too wide for the 440 zone; light ground, the same strip order as the dark system); unequal flush strips left→right in the order of the slide topline gradient blue → teal → orange
+    pattern: editorial row, "lines not shadows" — four ground-coloured hairline cuts at 32px (space-4) gutter pitch echoing the 12-column grid that divides every slide
+    scales: band inset 48 (space-6), height 96 (space-12), cuts 2px (border-hairline ×2), square corners except the outer ends at radius-md
+  -->
+  <svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+    <rect class="navy" x="48" y="40" width="160" height="96" rx="8"></rect>
+    <rect class="navy" x="200" y="40" width="8" height="96"></rect>
+    <rect class="blue" x="208" y="40" width="288" height="96"></rect>
+    <rect class="teal" x="496" y="40" width="256" height="96"></rect>
+    <rect class="orange" x="752" y="40" width="112" height="96"></rect>
+    <rect class="tint" x="864" y="40" width="48" height="96" rx="8"></rect>
+    <rect class="tint" x="864" y="40" width="8" height="96"></rect>
+    <line class="cut" x1="304" y1="40" x2="304" y2="136"></line>
+    <line class="cut" x1="400" y1="40" x2="400" y2="136"></line>
+    <line class="cut" x1="592" y1="40" x2="592" y2="136"></line>
+    <line class="cut" x1="688" y1="40" x2="688" y2="136"></line>
+  </svg>
+  <h1>FutureBanker Light</h1>
+  <p>Světlé plátno, čitelná data, jasný další krok.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,304 @@
+/* FutureBanker Light 1.0 — component styles (světlá varianta FutureBanker 2.4). Rozměry pro slide 1920 × 1080 (1 pt PowerPoint = 2 px); barvy, mezery, rádiusy a glow jen přes tokeny. */
+
+/* ---------- Kostra slidu ---------- */
+.fb-slide{position:relative;width:1920px;height:1080px;box-sizing:border-box;background:var(--ground);color:var(--ink);font-family:var(--font-sans);padding:0 var(--space-12);display:flex;flex-direction:column;overflow:hidden}
+.fb-topline{position:absolute;left:var(--space-12);right:var(--space-12);top:0;height:var(--border-topline);background:linear-gradient(90deg,var(--blue-400) 0%,var(--teal-500) 65%,var(--orange-400) 100%)}
+.fb-kicker{margin-top:58px;font-size:24px;line-height:30px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-tint)}
+.fb-title{margin:18px 0 0;max-width:1100px;font-size:80px;line-height:1.08;font-weight:800;letter-spacing:-.025em}
+.fb-title--plain{margin-top:120px}
+.fb-status{margin-top:20px;font-size:24px;line-height:30px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-tint)}
+.fb-status--agreed{color:var(--teal-tint)}
+.fb-content{margin-top:var(--space-8);flex:1;min-height:0}
+.fb-source{font-size:24px;line-height:1.4;color:var(--ink-faint);margin-top:30px}
+.fb-footer{display:flex;justify-content:space-between;font-size:24px;line-height:1.4;font-weight:500;letter-spacing:.1em;color:var(--ink-faint);padding:18px 0 40px}
+.fb-component-label{font-size:24px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:var(--space-2)}
+
+/* ---------- Titul, předěl, závěr ---------- */
+.fb-cover{position:relative;width:1920px;height:1080px;box-sizing:border-box;background:var(--ground);color:var(--ink);font-family:var(--font-sans);padding:0 var(--space-12);display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.fb-cover__kicker{font-size:24px;line-height:30px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-tint)}
+.fb-cover__title{margin:28px 0 0;max-width:1100px;font-size:96px;line-height:1.06;font-weight:800;letter-spacing:-.025em}
+.fb-cover__lead{margin-top:var(--space-6);max-width:1000px;font-size:26px;line-height:1.4;color:var(--ink-muted)}
+.fb-section__num{font-size:112px;line-height:1;font-weight:400;letter-spacing:-.02em;color:var(--teal-tint)}
+.fb-section__title{margin:var(--space-3) 0 0;font-size:88px;line-height:1.06;font-weight:800;letter-spacing:-.025em}
+.fb-section__sub{margin-top:var(--space-8);font-size:32px;color:var(--ink-muted)}
+.fb-thanks{align-items:center;text-align:center}
+.fb-thanks__title{margin:0;font-size:96px;line-height:1.1;font-weight:800;letter-spacing:-.025em}
+.fb-thanks__name{margin-top:var(--space-3);font-size:32px;color:var(--ink-muted)}
+.fb-horizon{position:absolute;left:-10%;right:-10%;bottom:-420px;height:560px;border-radius:var(--radius-circle);background:radial-gradient(ellipse at 50% 0%,var(--horizon-core) 0%,var(--horizon-mid) 45%,transparent 70%);filter:blur(40px);pointer-events:none}
+
+/* ---------- Bloby a glow ---------- */
+.fb-blob{position:absolute;border-radius:var(--radius-circle);filter:blur(70px);pointer-events:none;opacity:var(--opacity-blob)}
+.fb-blob--blue{background:var(--blue-400)}
+.fb-blob--teal{background:var(--teal-500)}
+.fb-blob--orange{background:var(--orange-400)}
+.fb-blob--navy{background:var(--navy-500)}
+.fb-blob--hero{width:var(--blob-hero);height:var(--blob-hero);filter:blur(60px);background:radial-gradient(circle at 35% 30%,var(--teal-500) 0%,transparent 55%),radial-gradient(circle at 30% 80%,var(--blue-400) 0%,transparent 50%),radial-gradient(circle at 85% 55%,var(--orange-400) 0%,transparent 45%)}
+.fb-blob--sm{width:var(--blob-accent);height:var(--blob-accent);filter:blur(60px)}
+.fb-glow-line{height:var(--border-glow-line);border-radius:2px}
+.fb-glow-line--blue{background:var(--blue-400);box-shadow:var(--glow-line-blue)}
+.fb-glow-line--teal{background:var(--teal-500);box-shadow:var(--glow-line-teal)}
+.fb-glow-line--orange{background:var(--orange-400);box-shadow:var(--glow-line-orange)}
+.fb-glow-label{display:inline-block;white-space:nowrap;padding:28px 40px;background:var(--navy-600);color:var(--ink-inverse);border-radius:var(--radius-lg);box-shadow:var(--glow-glass);font-size:36px;line-height:1;font-weight:500;letter-spacing:.18em;text-transform:uppercase}
+.fb-glow-label--a{box-shadow:var(--glow-orange);letter-spacing:0;font-weight:700;text-transform:none}
+.fb-glow-label--b{box-shadow:var(--glow-teal);letter-spacing:0;font-weight:700;text-transform:none}
+
+/* ---------- Štítky a ikony ---------- */
+.fb-chip{display:inline-flex;align-items:center;height:56px;padding:0 var(--space-4);border-radius:var(--radius-pill);font-size:26px;font-weight:700;color:var(--ink-inverse);background:var(--navy-500)}
+.fb-chip--new{background:var(--fill-new)}
+.fb-chip--solution{background:var(--teal-600)}
+.fb-chip--risk{background:var(--orange-500);color:var(--ink)}
+.fb-chip--done{background:var(--navy-500)}
+.fb-icon-circle{display:inline-flex;align-items:center;justify-content:center;width:var(--icon-circle);height:var(--icon-circle);border-radius:var(--radius-circle);background:var(--navy-500);color:var(--icon-on-navy)}
+.fb-icon-circle--sm{width:var(--icon-circle-sm);height:var(--icon-circle-sm)}
+.fb-icon-circle--teal{background:var(--teal-600);color:var(--ink-inverse)}
+.fb-icon-circle--blue{background:var(--blue-600);color:var(--ink-inverse)}
+.fb-icon-circle--orange{background:var(--orange-400);color:var(--ink)}
+.fb-icon-circle svg{width:48px;height:48px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fb-icon-circle--sm svg{width:36px;height:36px}
+
+/* ---------- Obsah, seznamy, odrážky ---------- */
+.fb-agenda{display:flex;flex-direction:column}
+.fb-agenda__item{display:grid;grid-template-columns:92px 1fr;align-items:start;padding:var(--space-3) 0;border-bottom:var(--border-hairline) solid var(--rule)}
+.fb-agenda__num{font-size:44px;line-height:1.1;font-weight:400;color:var(--teal-tint)}
+.fb-agenda__title{font-size:40px;line-height:1.2;font-weight:700}
+.fb-agenda__desc{margin-top:var(--space-1);font-size:28px;color:var(--ink-muted)}
+.fb-numlist{display:flex;flex-direction:column;gap:var(--space-2)}
+.fb-numlist__row{display:grid;grid-template-columns:72px 1fr;align-items:baseline;font-size:32px}
+.fb-numlist__num{font-weight:700;color:var(--blue-tint)}
+.fb-numlist--caution .fb-numlist__num{color:var(--orange-tint)}
+.fb-numlist--change .fb-numlist__num{color:var(--teal-tint)}
+.fb-numlist--ruled .fb-numlist__row{padding-bottom:var(--space-2);border-bottom:var(--border-hairline) solid var(--rule)}
+.fb-sidelist__head{font-size:36px;font-weight:700;margin-bottom:var(--space-2)}
+.fb-sidelist__item{font-size:32px;padding:var(--space-2) 0;border-bottom:var(--border-hairline) solid var(--rule)}
+.fb-metric{display:flex;align-items:baseline;gap:var(--space-4);margin-top:var(--space-3)}
+.fb-metric__value{flex:none;white-space:nowrap;font-size:56px;line-height:1.1;font-weight:700;letter-spacing:-.02em;color:var(--teal-tint)}
+.fb-metric--caution .fb-metric__value{color:var(--orange-tint)}
+.fb-metric--fact .fb-metric__value{color:var(--blue-tint)}
+.fb-metric__desc{font-size:28px;color:var(--ink-muted)}
+.fb-metric--stack{flex-direction:column;align-items:flex-start;gap:var(--space-1)}
+.fb-bullets{list-style:none;margin:0;padding:0;font-size:32px;line-height:1.45}
+.fb-bullets>li{position:relative;padding-left:var(--space-6);margin-bottom:var(--space-3)}
+.fb-bullets>li::before{content:"•";position:absolute;left:4px;color:var(--teal-tint)}
+.fb-bullets ul{list-style:none;margin:var(--space-1) 0 0;padding:0;font-size:28px;color:var(--ink-muted)}
+.fb-bullets ul>li{position:relative;padding-left:var(--space-6);margin-top:var(--space-1)}
+.fb-bullets ul>li::before{content:"–";position:absolute;left:4px;color:var(--blue-tint)}
+.fb-bullets--fact>li::before{color:var(--blue-tint)}
+
+/* ---------- Sloupce a karty ---------- */
+.fb-column{border-top:var(--border-hairline) solid var(--rule);padding-top:var(--space-3)}
+.fb-column__head{font-size:40px;line-height:1.2;font-weight:700;color:var(--blue-tint);margin-bottom:var(--space-3)}
+.fb-column__head--change{color:var(--teal-tint)}
+.fb-column__head--caution{color:var(--orange-tint)}
+.fb-column__label{font-size:36px;font-weight:700;margin-top:var(--space-3)}
+.fb-column__desc{font-size:28px;line-height:1.45;color:var(--ink-muted);margin-top:var(--space-1)}
+
+.fb-kpi-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-2)}
+.fb-kpi{background:var(--surface);border-top:var(--border-accent) solid var(--blue-400);border-radius:0 0 var(--radius-md) var(--radius-md);padding:var(--space-6) var(--space-4) var(--space-4)}
+.fb-kpi--change{border-top-color:var(--teal-500)}
+.fb-kpi--caution{border-top-color:var(--orange-400)}
+.fb-kpi__value{font-size:96px;line-height:1;font-weight:500;letter-spacing:-.03em;color:var(--blue-tint)}
+.fb-kpi--sm .fb-kpi__value{font-size:80px}
+.fb-kpi--change .fb-kpi__value{color:var(--teal-tint)}
+.fb-kpi--caution .fb-kpi__value{color:var(--orange-tint)}
+.fb-kpi__label{margin-top:var(--space-3);font-size:36px;font-weight:700}
+.fb-kpi__note{margin-top:var(--space-1);font-size:28px;color:var(--ink-muted)}
+
+.fb-highlight{background:var(--surface-raised);border-top:var(--border-accent) solid var(--teal-500);border-radius:0 0 var(--radius-md) var(--radius-md);padding:var(--space-4)}
+.fb-highlight__title{font-size:36px;font-weight:700;color:var(--teal-tint);line-height:1.2}
+.fb-highlight__note{margin-top:var(--space-1);font-size:28px;line-height:1.4;color:var(--ink-muted)}
+.fb-highlight__value{margin-top:var(--space-3);font-size:80px;font-weight:700;letter-spacing:-.02em;line-height:1}
+.fb-highlight__divider{margin:var(--space-3) 0;border-top:var(--border-hairline) solid var(--rule)}
+.fb-highlight__date{font-size:40px;font-weight:700}
+
+.fb-action{display:flex;align-items:center;gap:var(--space-4);background:var(--surface-callout);border-left:var(--border-action) solid var(--teal-500);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:var(--space-3) var(--space-4)}
+.fb-action__label{font-size:32px;font-weight:700;color:var(--teal-tint);white-space:nowrap}
+.fb-action__text{font-size:32px;line-height:1.4}
+.fb-action--caution{background:var(--surface-caution);border-left-color:var(--orange-400)}
+.fb-action--caution .fb-action__label{color:var(--orange-tint)}
+
+.fb-variant{background:var(--surface);border-left:var(--border-action) solid var(--blue-400);border-radius:0 var(--radius-md) var(--radius-md) 0;padding:var(--space-4)}
+.fb-variant--a{border-left-color:var(--blue-400)}
+.fb-variant--b{border-left-color:var(--teal-500)}
+.fb-variant__title{font-size:36px;font-weight:700;color:var(--blue-tint)}
+.fb-variant--b .fb-variant__title{color:var(--teal-tint)}
+.fb-variant__desc{margin-top:var(--space-2);font-size:28px}
+
+.fb-tabcard{position:relative;padding-top:56px}
+.fb-tabcard__tab{position:absolute;left:0;top:0;display:flex;align-items:center;gap:var(--space-2);height:112px;padding:0 var(--space-4);border-radius:var(--radius-md);background:var(--navy-500);color:var(--ink-inverse);font-size:36px;font-weight:700;z-index:1}
+.fb-tabcard__tab svg{width:var(--icon-inline);height:var(--icon-inline);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fb-tabcard--teal .fb-tabcard__tab{background:var(--teal-600)}
+.fb-tabcard--blue .fb-tabcard__tab{background:var(--blue-400)}
+.fb-tabcard--blue-deep .fb-tabcard__tab{background:var(--blue-600)}
+.fb-tabcard__body{background:var(--surface);border-radius:var(--radius-md);padding:84px var(--space-4) var(--space-4) var(--space-8);min-height:160px;display:flex;justify-content:space-between;align-items:flex-start;gap:var(--space-4)}
+.fb-tabcard__desc{font-size:28px;line-height:1.45}
+.fb-tabcard__num{font-size:36px;font-weight:700;color:var(--blue-tint)}
+.fb-tabcard--teal .fb-tabcard__num{color:var(--teal-tint)}
+
+/* ---------- Proces, timeline, srovnání ---------- */
+.fb-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--space-3)}
+.fb-step{border-top:var(--border-accent) solid var(--blue-400);padding-top:var(--space-2)}
+.fb-step__head{display:flex;align-items:center;gap:var(--space-3);margin-top:var(--space-2)}
+.fb-step__num{font-size:36px;font-weight:700;color:var(--blue-tint)}
+.fb-step__title{margin-top:var(--space-3);font-size:36px;font-weight:700}
+.fb-step__note{margin-top:var(--space-1);font-size:28px;line-height:1.45;color:var(--ink-muted)}
+
+.fb-stepcards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--space-4);align-items:start}
+.fb-stepcard{position:relative;background:var(--surface);border-top:var(--border-accent) solid var(--blue-400);border-radius:0 0 var(--radius-md) var(--radius-md);padding:var(--space-12) var(--space-4) var(--space-4);text-align:center;min-height:360px;box-sizing:border-box}
+.fb-stepcard--orange{border-top-color:var(--orange-400)}
+.fb-stepcard--teal{border-top-color:var(--teal-500)}
+.fb-stepcard__icon{position:absolute;left:50%;top:0;transform:translate(-50%,-50%)}
+.fb-stepcard__title{font-size:36px;font-weight:700}
+.fb-stepcard__note{margin-top:var(--space-2);font-size:28px;line-height:1.45;color:var(--ink-muted)}
+.fb-stepcard__num{margin-top:var(--space-4);font-size:72px;font-weight:700;letter-spacing:-.02em;color:var(--blue-tint)}
+.fb-stepcard--orange .fb-stepcard__num{color:var(--orange-tint)}
+.fb-stepcard--teal .fb-stepcard__num{color:var(--teal-tint)}
+.fb-stepcards--stagger>:nth-child(2){margin-top:var(--space-6)}
+.fb-stepcards--stagger>:nth-child(3){margin-top:var(--space-12)}
+.fb-stepcards--stagger>:nth-child(4){margin-top:var(--space-6)}
+
+.fb-timeline{position:relative;padding:160px 0}
+.fb-timeline__axis{position:absolute;left:0;right:0;top:50%;height:0;border-top:6px dotted var(--orange-400)}
+.fb-timeline__stops{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.fb-timeline__stop{position:relative;text-align:center}
+.fb-timeline__marker{position:absolute;left:50%;top:50%;width:36px;height:36px;transform:translate(-50%,-50%) rotate(30deg);background:var(--blue-600);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.fb-timeline__stop--muted .fb-timeline__marker{background:var(--navy-500)}
+.fb-timeline__stop--teal .fb-timeline__marker{background:var(--teal-600)}
+.fb-timeline__card{display:inline-block;background:var(--surface);border-radius:var(--radius-md);padding:var(--space-3) var(--space-4);font-size:36px;font-weight:700;color:var(--blue-tint)}
+.fb-timeline__stop--teal .fb-timeline__card{color:var(--teal-tint)}
+.fb-timeline__text{font-size:28px;line-height:1.45;color:var(--ink-muted);max-width:360px;margin:0 auto}
+.fb-timeline__up{position:absolute;left:0;right:0;bottom:calc(50% + 48px)}
+.fb-timeline__down{position:absolute;left:0;right:0;top:calc(50% + 48px)}
+
+.fb-compare{display:grid;grid-template-columns:1fr 64px 1fr;gap:var(--space-4);align-items:stretch}
+.fb-compare__panel{background:var(--surface);border-radius:var(--radius-md);padding:var(--space-4) var(--space-6);border-left:var(--border-action) solid var(--orange-400)}
+.fb-compare__panel--b{border-left:0;border-right:var(--border-action) solid var(--blue-400)}
+.fb-compare__row{display:flex;align-items:center;gap:var(--space-4);padding:var(--space-3) 0;border-bottom:2px solid var(--orange-400)}
+.fb-compare__row:last-child{border-bottom:0}
+.fb-compare__panel--b .fb-compare__row{flex-direction:row-reverse;text-align:right;border-bottom-color:var(--blue-400)}
+.fb-compare__row svg{width:56px;height:56px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;color:var(--orange-tint)}
+.fb-compare__panel--b .fb-compare__row svg{color:var(--blue-tint)}
+.fb-compare__title{font-size:32px;font-weight:700;color:var(--orange-tint)}
+.fb-compare__panel--b .fb-compare__title{color:var(--blue-tint)}
+.fb-compare__desc{font-size:28px;color:var(--ink)}
+.fb-compare__axis{width:2px;margin:var(--space-6) auto;background:var(--ink-muted)}
+
+/* ---------- SWOT ---------- */
+.fb-swot{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-8) var(--space-6)}
+.fb-swot__cell{padding-bottom:var(--space-6);border-bottom:var(--border-swot) solid var(--blue-400);box-shadow:var(--glow-swot-blue)}
+.fb-swot__cell--s{border-bottom-color:var(--orange-400);box-shadow:var(--glow-swot-orange)}
+.fb-swot__cell--o{border-bottom-color:var(--teal-500);box-shadow:var(--glow-swot-teal)}
+.fb-swot__title{font-size:40px;font-weight:700}
+.fb-swot__desc{margin-top:var(--space-1);font-size:28px;color:var(--ink-muted)}
+.fb-swot__letter{position:absolute;font-size:72px;font-weight:800;color:var(--ink);transform:translate(-50%,-50%)}
+
+/* ---------- Tabulka a graf ---------- */
+.fb-table{width:100%;border-collapse:collapse;font-size:32px;border-radius:var(--radius-sm);overflow:hidden}
+.fb-table th{background:var(--surface-header);color:var(--ink-inverse);text-align:left;font-weight:700;font-size:28px;padding:var(--space-3) var(--space-4);border:var(--border-hairline) solid var(--rule)}
+.fb-table td{background:var(--surface);padding:var(--space-2) var(--space-4);vertical-align:middle;border:var(--border-hairline) solid var(--rule)}
+.fb-table__head{font-size:40px;font-weight:700;color:var(--blue-tint);margin-bottom:var(--space-3)}
+.fb-table__desc{font-size:32px;margin-bottom:var(--space-2)}
+.fb-chart{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--space-6);align-items:start}
+.fb-chart__legend{display:flex;gap:var(--space-4);font-size:26px;color:var(--ink-muted);justify-content:center;margin-bottom:var(--space-3)}
+.fb-chart__legend i{display:inline-block;width:20px;height:20px;margin-right:8px;vertical-align:-2px;background:var(--chart-muted)}
+.fb-chart__legend i.focus{background:var(--chart-focus)}
+.fb-chart__note{font-size:24px;color:var(--ink-faint);margin-top:var(--space-3)}
+.fb-chart__cards{display:flex;flex-direction:column;gap:var(--space-3)}
+
+/* ---------- Citát ---------- */
+.fb-quote{position:relative;margin:0 auto;width:1340px;min-height:560px;box-sizing:border-box;background:var(--surface-callout);border-radius:16px;box-shadow:var(--glow-blue),var(--glow-teal);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:var(--space-12)}
+.fb-quote__text{margin:0;font-size:56px;line-height:1.3;font-weight:400;max-width:1100px}
+.fb-quote__author{margin-top:var(--space-8);font-size:28px;font-weight:700;color:var(--teal-tint)}
+
+/* ---------- Rámečky (assety) ---------- */
+.fb-frame{border-radius:var(--radius-sm);color:var(--ink-inverse);background:linear-gradient(90deg,var(--blue-400),var(--blue-600))}
+.fb-frame--steel{background:linear-gradient(90deg,var(--navy-500),var(--navy-600))}
+.fb-frame--dark{background:linear-gradient(180deg,var(--navy-500),var(--navy-600) 75%)}
+
+/* ---------- 2.1 · Statement a report (z oficiální šablony ČS: Statement 95 pt, REPORT 12 pt) ---------- */
+.fb-statement{margin:var(--space-4) 0 0;font-size:190px;line-height:1;font-weight:800;letter-spacing:-.03em}
+.fb-report{font-size:24px;line-height:1.45}
+.fb-report--2col{columns:2;column-gap:var(--space-4)}
+.fb-report__block{break-inside:avoid;margin-bottom:var(--space-3)}
+.fb-report__label{font-size:24px;line-height:1.4;font-weight:700;margin-bottom:var(--space-1)}
+.fb-report__text{color:var(--ink-muted)}
+
+/* ---------- 2.1 · Výuka: pravidla, anotovaná obrazovka, ano/ne (vzor CookBook 3.0) ---------- */
+.fb-rules{display:flex;flex-direction:column;gap:var(--space-2)}
+.fb-rules__head{border-top:var(--border-accent) solid var(--blue-400);padding-top:var(--space-2);margin-bottom:var(--space-1);font-size:36px;line-height:1.3;font-weight:700;color:var(--blue-tint)}
+.fb-rules--orange .fb-rules__head{border-top-color:var(--orange-400);color:var(--orange-tint)}
+.fb-rules--teal .fb-rules__head{border-top-color:var(--teal-500);color:var(--teal-tint)}
+.fb-rule{display:grid;grid-template-columns:var(--hotspot) 1fr;align-items:center;gap:var(--space-3);background:var(--surface);border-radius:var(--radius-md);padding:var(--space-2) var(--space-3)}
+.fb-rule__num{display:flex;align-items:center;justify-content:center;width:var(--hotspot);height:var(--hotspot);border-radius:var(--radius-circle);font-size:28px;line-height:1;font-weight:700;color:var(--blue-tint)}
+.fb-rules--orange .fb-rule__num{color:var(--orange-tint)}
+.fb-rules--teal .fb-rule__num{color:var(--teal-tint)}
+.fb-rule--linked .fb-rule__num{background:var(--hotspot-fill);color:var(--on-hotspot)}
+.fb-rule__text{font-size:28px;line-height:1.4}
+.fb-rule__title{font-size:32px;line-height:1.3;font-weight:700}
+.fb-rule__desc{margin-top:4px;font-size:26px;line-height:1.4;color:var(--ink-muted)}
+.fb-rules--grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2) var(--space-4)}
+.fb-rules--grid .fb-rules__head{grid-column:1/-1}
+
+.fb-annot{position:relative;display:inline-block;line-height:0}
+.fb-annot--framed{padding:var(--space-2);background:var(--navy-600);border-radius:var(--radius-lg)}
+.fb-annot__img{display:block;max-width:100%;height:auto}
+.fb-annot--framed .fb-annot__img{border-radius:var(--radius-sm)}
+.fb-hotspot{position:absolute;display:flex;align-items:center;justify-content:center;width:var(--hotspot);height:var(--hotspot);border-radius:var(--radius-circle);background:var(--hotspot-fill);color:var(--on-hotspot);font-size:28px;line-height:1;font-weight:700;transform:translate(-50%,-50%);outline:3px solid var(--ground)}
+
+.fb-dodont{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)}
+.fb-dodont__item{background:var(--surface);border-top:var(--border-accent) solid var(--teal-500);border-radius:0 0 var(--radius-md) var(--radius-md);padding:var(--space-4)}
+.fb-dodont__item--dont{border-top-color:var(--orange-400)}
+.fb-dodont__label{display:flex;align-items:center;gap:var(--space-2);font-size:36px;line-height:1.3;font-weight:700;color:var(--teal-tint)}
+.fb-dodont__item--dont .fb-dodont__label{color:var(--orange-tint)}
+.fb-dodont__label svg{width:40px;height:40px;flex:none;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.fb-dodont__example{position:relative;margin-top:var(--space-3);min-height:220px;box-sizing:border-box;display:flex;align-items:center;padding:var(--space-4);background:var(--ground);border-radius:var(--radius-sm);overflow:hidden}
+.fb-dodont__item--dont .fb-dodont__example::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top right,transparent calc(50% - 2px),var(--orange-400) calc(50% - 2px),var(--orange-400) calc(50% + 2px),transparent calc(50% + 2px))}
+.fb-dodont__note{margin-top:var(--space-3);font-size:28px;line-height:1.45;color:var(--ink-muted)}
+
+/* ---------- 2.1 · Ilustrace: panel + vektorový tvar + 3D objekt + doplňky (pravidla George, barvy FutureBanker) ---------- */
+.fb-illu{position:relative;width:var(--illustration-w);height:var(--illustration-h);border-radius:var(--radius-lg);background:var(--navy-500);overflow:hidden;flex:none}
+.fb-illu--navy{background:var(--navy-600)}
+.fb-illu--blue{background:var(--blue-600)}
+.fb-illu--bare{background:none;overflow:visible}
+.fb-illu__inner{position:absolute;left:50%;top:50%;width:var(--illustration-inner-w);height:var(--illustration-inner-h);transform:translate(-50%,-50%)}
+.fb-illu__shape{position:absolute;left:50%;top:50%;width:var(--illustration-shape);height:var(--illustration-shape);transform:translate(-50%,-50%);fill:var(--teal-600)}
+.fb-illu--navy .fb-illu__shape,.fb-illu--bare .fb-illu__shape{fill:var(--blue-600)}
+.fb-illu--blue .fb-illu__shape{fill:var(--blue-400)}
+.fb-illu__shape--soft{opacity:var(--opacity-shape-soft)}
+.fb-illu__object{position:absolute;left:50%;top:50%;max-width:72%;max-height:100%;transform:translate(-50%,-50%)}
+.fb-illu__accent{position:absolute}
+.fb-illu__accent--spark{fill:var(--orange-400)}
+.fb-shape-swatch{width:96px;height:96px;fill:var(--teal-600)}
+
+/* ---------- 2.2 · Originální ikony ze šablony Síť (plné tvary, barva přes color) ---------- */
+svg.fb-icon{fill:currentColor;stroke:none}
+.fb-icon-circle svg.fb-icon,.fb-tabcard__tab svg.fb-icon,.fb-compare__row svg.fb-icon{fill:currentColor;stroke:none}
+.fb-icon-inline{display:inline-flex;width:var(--icon-inline);height:var(--icon-inline);flex:none}
+.fb-icon-inline svg{width:100%;height:100%}
+
+/* ---------- 2.3 · Originální bubliny ze šablony Síť vložené jako obrázek (pozici a šířku určuje konzument) ---------- */
+.fb-blob-img{position:absolute;pointer-events:none;user-select:none;max-width:none}
+
+/* ---------- 2.4 · Pevná pásma slidu: titulek y 106–279, obsah y 343–916, lišta y 823–916, zdroj y 946, patička y 1006 ---------- */
+.fb-slide--zoned .fb-title{height:173px}
+.fb-slide--zoned .fb-content{flex:none;height:573px;display:flex;flex-direction:column}
+.fb-slide--zoned .fb-content>.fb-action{margin-top:auto}
+.fb-slide--zoned .fb-footer{margin-top:auto}
+.fb-content--center{justify-content:center}
+
+/* ---------- 2.4 · Karty kroků se stejnou výškou a číslem u spodní hrany ---------- */
+.fb-stepcards--even .fb-stepcard{min-height:408px;display:flex;flex-direction:column;align-items:center}
+.fb-stepcards--even .fb-stepcard__num{margin-top:auto;padding-top:var(--space-4)}
+
+/* ---------- 2.4 · Srovnání „před a po“: nový stav teal ---------- */
+.fb-compare--change .fb-compare__panel--b{border-right-color:var(--teal-500)}
+.fb-compare--change .fb-compare__panel--b .fb-compare__row{border-bottom-color:var(--teal-500)}
+.fb-compare--change .fb-compare__panel--b .fb-compare__row svg,.fb-compare--change .fb-compare__panel--b .fb-compare__title{color:var(--teal-tint)}
+
+/* ---------- Light 1.0 · Bílé logo na tmavé destičce, písmeno SWOT na ocelové bublině ---------- */
+.fb-logo-plate{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;padding:var(--space-2) var(--space-3);background:var(--logo-plate);border-radius:var(--radius-sm);line-height:0}
+.fb-logo-plate img{display:block;height:100%;width:auto}
+.fb-swot__letter--inverse{color:var(--ink-inverse)}
+
+/* ---------- Light 1.9 · Pevná pásma drží i se status tagem a bez kickeru ---------- */
+.fb-slide--zoned .fb-status{margin-top:14px;margin-bottom:-44px}
+.fb-slide--zoned .fb-title--plain{margin-top:106px}

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OP4 Rozhodnutí – šablona one-pageru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap">
+<style>
+/* ŠABLONA OP4 (rozhodovací one-pager, vzor: Úvěry 2027, 7. 12. 2026). Všechna čísla jsou ukázková.
+   VOICE: věcný podklad pro rozhodovatele, dvě férově popsané varianty, rozhodnutí za 2 minuty
+   IDEA: rozcestí – poučení, dvě cesty, na koho cílí na ose bankéřů, kolik to přinese v Kč
+   PICTURE: srovnání A × B, osa současných bankéřů 20/60/20 se závorkami variant, tabulka přínosu v Kč
+   COLOUR and TYPE: noční modrá + modrá pro A, zelená pro B (stejná váha), šedé poučení; Inter
+   LAYOUT: A4 1240 × 1754, okraje 72, poučení tiché, varianty dominantní, rozhodnutí na konci */
+@page{size:1240px 1754px;margin:0}
+:root{--navy:#0b2545;--navy-2:#13315c;--blue:#2870ed;--blue-ink:#135ee2;--blue-soft:#eaf1fe;--green:#09786a;--green-soft:#e3f4f1;
+--ink:#0d1b2a;--ink-2:#44576a;--ink-3:#5f6f80;--line:#d9e1ea;--paper:#f4f7fb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#dfe6ee}
+body{font-family:"Inter",system-ui,"Segoe UI",Arial,sans-serif;font-feature-settings:"cv11","ss03";color:var(--ink);-webkit-font-smoothing:antialiased}
+.wrap{width:1240px;margin:0 auto;transform-origin:top left}
+.a4{width:1240px;height:1754px;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.num{font-feature-settings:"tnum";white-space:nowrap}
+
+/* Záhlaví */
+.hero{flex:none;background:var(--navy);color:#fff;padding:28px 72px 20px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-180px;top:-220px;width:560px;height:560px;border-radius:50%;background:var(--navy-2)}
+.hero>*{position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center}
+.pill{font-size:18px;font-weight:600;background:var(--blue);color:#fff;border-radius:999px;padding:7px 16px}
+.org{font-size:18px;font-weight:500;color:#b9c7da;text-align:right;line-height:1.3}.org b{display:block;font-weight:700;color:#fff}
+h1{font-size:52px;line-height:1.04;font-weight:800;letter-spacing:-.035em;margin-top:12px;max-width:1096px;text-wrap:balance}
+.lead{font-size:23px;line-height:1.45;color:#c9d5e5;margin-top:12px;max-width:1000px}
+.lead b{color:#fff;font-weight:600}
+.map{display:grid;grid-template-columns:repeat(4,1fr);margin-top:16px;position:relative}
+.map::before{content:"";position:absolute;left:24px;right:calc(25% - 24px);top:23px;height:2px;background:#3d5c86}
+.stop{position:relative;padding-right:16px}
+.dot{width:48px;height:48px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:22px;font-weight:800}
+.stop b{display:block;font-size:22px;font-weight:700;margin-top:12px}
+.stop span{display:block;font-size:18px;color:#b9c7da;margin-top:2px}
+
+/* Bloky */
+.body{padding:0 72px;display:flex;flex-direction:column;flex:1}
+.blk{margin-top:16px}
+.hd{display:flex;align-items:center;gap:16px}
+.hd .dot{width:40px;height:40px;font-size:19px;background:var(--navy);color:#fff;flex:none}
+h2{font-size:28px;line-height:1.2;font-weight:700;letter-spacing:-.015em}
+
+/* 1 poučení – tiché */
+.lesson{margin-top:20px;border:1.5px solid var(--line);border-radius:12px;padding:14px 22px 15px;display:grid;grid-template-columns:auto 1fr 1fr 1.25fr;gap:24px;align-items:center;position:relative}
+.lesson .ttl{position:absolute;top:-12px;left:18px;background:#fff;padding:0 10px;font-size:18px;font-weight:800;letter-spacing:.02em;color:var(--ink-2)}
+.lesson .dot{width:34px;height:34px;font-size:18px;background:#fff;color:var(--ink-3);border:2px solid var(--ink-3)}
+.lt small{display:block;font-size:18px;font-weight:700;color:var(--ink-3)}
+.lt p{font-size:19px;line-height:1.38;color:var(--ink-2);margin-top:2px}
+.lt b{color:var(--ink);font-weight:700}
+
+/* 2 varianty */
+.vs{display:grid;grid-template-columns:172px 1fr 1fr;column-gap:14px;margin-top:14px}
+.vh{border-radius:10px 10px 0 0;padding:14px 20px 12px;color:#fff}
+.vh small{display:flex;justify-content:space-between;align-items:center;font-size:18px;font-weight:800;letter-spacing:.04em;color:rgba(255,255,255,.85)}
+.vh b{display:block;font-size:25px;line-height:1.2;font-weight:700;margin-top:4px}
+.va{background:var(--blue-ink)}.vb{background:var(--green)}
+.tag{font-size:18px;font-weight:700;letter-spacing:0;border-radius:999px;padding:3px 11px;background:#fff;color:var(--green)}
+.rl,.ca,.cb{padding:8px 20px;font-size:19px;line-height:1.36;border-bottom:1px solid var(--line)}
+.rl{padding-left:0;font-weight:700;font-size:18px;color:var(--ink-3)}
+.ca{background:#f6f9fe}.cb{background:#f3faf8}
+.ca.last,.cb.last{border-radius:0 0 10px 10px;border-bottom:0}.rl.last{border-bottom:0}
+.why{margin-top:12px;font-size:19px;line-height:1.4;color:var(--ink-2)}
+.why b{color:var(--green)}
+
+/* 3 osa bankéřů – skutečné rozložení plnění */
+.axis{margin-top:14px}
+.g6{display:grid;grid-template-columns:27fr 12fr 13fr 18fr 15fr 15fr;gap:4px}
+.br{text-align:center;font-size:18px;font-weight:700;padding-bottom:14px;position:relative}
+.br::after{content:"";position:absolute;left:6px;right:6px;bottom:0;height:10px;border:2.5px solid currentColor;border-bottom:0;border-radius:6px 6px 0 0}
+.br.a{color:var(--blue-ink)}.br.b{color:var(--green);grid-column:2/5}
+.bin{border-radius:6px;padding:9px 12px 10px;background:var(--paper);margin-top:4px}
+.bin small{display:block;font-size:18px;font-weight:700;color:var(--ink-3);white-space:nowrap}
+.bin b{display:block;font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-top:3px;font-feature-settings:"tnum"}
+.bin span{font-size:18px;font-weight:600;color:var(--ink-2)}
+.bin.lo{background:var(--blue-soft)}.bin.lo small,.bin.lo b{color:var(--blue-ink)}
+.bin.mid{background:var(--green-soft)}.bin.mid small,.bin.mid b{color:var(--green)}
+.desc{font-size:18px;line-height:1.35;color:var(--ink-2);padding:8px 2px 0}
+.desc b{color:var(--ink);font-weight:700}
+.desc.m{grid-column:2/5}.desc.t{grid-column:5/7}
+.reg{display:flex;justify-content:space-between;gap:16px;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:18px;color:var(--ink-2)}
+.reg b{color:var(--ink)}
+
+/* 4 přínos */
+.tb{width:100%;border-collapse:collapse;margin-top:12px}
+.tb th{font-size:18px;font-weight:700;color:var(--ink-3);text-align:right;padding:0 0 8px 14px;border-bottom:2px solid var(--ink);line-height:1.25;vertical-align:bottom}
+.tb th:first-child,.tb td:first-child{text-align:left;padding-left:0}
+.tb td{font-size:19px;color:var(--ink-2);text-align:right;padding:9px 0 9px 14px;border-bottom:1px solid var(--line);white-space:nowrap;font-feature-settings:"tnum"}
+.tb td:first-child{font-weight:700;color:var(--ink)}
+.tb td.k{font-size:24px;font-weight:800;color:var(--ink)}
+.tb tr.a td.k{color:var(--blue-ink)}.tb tr.b td.k{color:var(--green)}
+.diff{margin-top:8px;background:var(--green-soft);border-radius:10px;padding:5px 16px;font-size:20px;font-weight:600;color:var(--ink)}.diff b{color:var(--green);font-weight:800}
+.note{font-size:18px;line-height:1.42;color:var(--ink-3);margin-top:8px}
+.note b{color:var(--ink-2)}
+
+/* Rozhodnutí a patička */
+.ask{margin-top:auto;background:var(--navy);color:#fff;border-radius:12px;padding:18px 28px 20px}
+.ask small{display:block;font-size:18px;font-weight:700;color:#b9c7da}
+.ask h3{font-size:27px;line-height:1.25;font-weight:800;letter-spacing:-.01em;margin-top:4px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+.op{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.09);border-radius:10px;padding:11px 16px}
+.op .box{width:26px;height:26px;border:2.5px solid #fff;border-radius:6px;flex:none}
+.op span{font-size:19px;line-height:1.3}.op b{font-weight:700}
+.ft{display:flex;justify-content:space-between;gap:24px;font-size:18px;line-height:1.35;color:var(--ink-3);padding:9px 0 10px}
+
+@media print{html{background:#fff}.wrap{transform:none!important;margin:0}}
+</style></head><body>
+<div class="wrap" id="w"><main class="a4">
+<header class="hero">
+ <div class="top"><span class="pill">Podklad pro [komu: tým / vedení]</span><span class="org">Retail Learning &amp; Development<b>[Jméno autora]</b></span></div>
+ <h1>[Téma] 2027: kterou cestou k&nbsp;cíli?</h1>
+ <p class="lead">Navrhujeme dvě varianty a&nbsp;obě umíme připravit. Od [kdo rozhoduje] potřebujeme jasné zadání: <b>[otázka, na kterou má rozhodovatel odpovědět jednou větou]?</b></p>
+ <nav class="map" aria-label="Čtyři kroky">
+  <div class="stop"><div class="dot">1</div><b>Poučení</b><span>co víme z&nbsp;loňska</span></div>
+  <div class="stop"><div class="dot">2</div><b>Dvě varianty</b><span>návrh</span></div>
+  <div class="stop"><div class="dot">3</div><b>Na koho cílí</b><span>rozložení dnes</span></div>
+  <div class="stop"><div class="dot">4</div><b>Co přinesou</b><span>dopad v&nbsp;Kč</span></div>
+ </nav>
+</header>
+
+<div class="body">
+ <section class="lesson" aria-label="Poučení">
+  <span class="ttl">Poučení z&nbsp;roku 2026</span>
+  <div class="dot">1</div>
+  <div class="lt"><small>Skupina A · 600 lidí</small><p>Výsledek 15 → 30&nbsp;% (+15&nbsp;p.&nbsp;b.), +0,5 mil. Kč na osobu.</p></div>
+  <div class="lt"><small>Skupina B · 800 lidí</small><p>Výsledek 85 → 115&nbsp;% (+30&nbsp;p.&nbsp;b.), <b>+1,0 mil. Kč</b> na osobu.</p></div>
+  <div class="lt"><small>Co z&nbsp;toho plyne</small><p><b>Skupina B přidala 2× větší posun</b> než skupina A.</p></div>
+ </section>
+
+ <section class="blk">
+  <div class="hd"><div class="dot">2</div><h2>Návrh: dvě varianty, každá s&nbsp;jiným hlavním cílem</h2></div>
+  <div class="vs">
+   <div></div>
+   <div class="vh va"><small>VARIANTA A</small><b>[Krátký název varianty A]</b></div>
+   <div class="vh vb"><small>VARIANTA B<span class="tag">doporučujeme</span></small><b>[Krátký název varianty B]</b></div>
+
+   <div class="rl">Hlavní cíl</div><div class="ca">[Jedna věta]</div><div class="cb">[Jedna věta]</div>
+   <div class="rl">Koho zapojíme</div><div class="ca">Skupina A (500)</div><div class="cb">Skupina B (750)</div>
+   <div class="rl">Jak</div><div class="ca">[Forma, délka]</div><div class="cb">[Forma, délka]</div>
+   <div class="rl">Co sledujeme</div><div class="ca">[Metrika]</div><div class="cb">[Metrika]</div>
+   <div class="rl">Silná stránka</div><div class="ca">[Férově popsaná výhoda]</div><div class="cb">[Férově popsaná výhoda]</div>
+   <div class="rl last">Slabší stránka</div><div class="ca last">[Férově popsaná slabina]</div><div class="cb last">[Férově popsaná slabina]</div>
+  </div>
+  <p class="why"><b>Proč doporučujeme B:</b> zapojíme 1,5× víc lidí, kteří loni udělali 2× větší posun. <b>To je 3× větší dopad.</b></p>
+ </section>
+
+ <section class="blk">
+  <div class="hd"><div class="dot">3</div><h2>Na koho která varianta cílí: rozložení výsledků dnes</h2></div>
+  <div class="axis">
+   <div class="g6"><div class="br a">Varianta A</div><div class="br b">Varianta B</div><div></div></div>
+   <div class="g6">
+    <div class="bin lo"><small>0–49&nbsp;% plánu</small><b>500</b><span>28&nbsp;% lidí</span></div>
+    <div class="bin mid"><small>50–79&nbsp;%</small><b>200</b><span>11&nbsp;%</span></div>
+    <div class="bin mid"><small>80–99&nbsp;%</small><b>250</b><span>14&nbsp;%</span></div>
+    <div class="bin mid"><small>100–119&nbsp;%</small><b>300</b><span>17&nbsp;%</span></div>
+    <div class="bin"><small>120–149&nbsp;%</small><b>280</b><span>16&nbsp;%</span></div>
+    <div class="bin"><small>150&nbsp;% a&nbsp;víc</small><b>250</b><span>14&nbsp;%</span></div>
+    <div class="desc"><b>Málo nebo nic.</b> Nejdřív potřebují základ.</div>
+    <div class="desc m"><b>750 lidí (42&nbsp;%) to dělá, ale pod 120&nbsp;%.</b> Loni tahle skupina rostla nejvíc.</div>
+    <div class="desc t"><b>Nad 120&nbsp;% (30&nbsp;%).</b> Umí to, potřebují hlavně čas.</div>
+   </div>
+   <p class="reg"><span>Celkem: <b>1&nbsp;780 lidí</b> s&nbsp;plánem</span><span>[Region / segment]: A <b>70</b> · B <b>130</b> · nad 120&nbsp;% <b>80</b></span></p>
+  </div>
+ </section>
+
+ <section class="blk">
+  <div class="hd"><div class="dot">4</div><h2>Co varianty přinesou, když skupina zopakuje loňský posun</h2></div>
+  <table class="tb">
+   <thead><tr><th>Varianta</th><th>Zapojení<br>lidé</th><th>Cíl: posun<br>plnění</th><th>Dopad<br>za kvartál</th><th>Dopad<br>za rok</th><th>Marže<br>za rok</th><th>Plnění plánu<br>celku</th></tr></thead>
+   <tbody>
+    <tr class="a"><td>A · pod 50&nbsp;%</td><td>500</td><td>+15&nbsp;p.&nbsp;b.</td><td>240 mil. Kč</td><td class="k">0,96 mld. Kč</td><td class="k">38 mil. Kč</td><td>+4&nbsp;p.&nbsp;b.</td></tr>
+    <tr class="b"><td>B · 50–119&nbsp;%</td><td>750</td><td>+30&nbsp;p.&nbsp;b.</td><td>720 mil. Kč</td><td class="k">2,88 mld. Kč</td><td class="k">115 mil. Kč</td><td>+12&nbsp;p.&nbsp;b.</td></tr>
+   </tbody>
+  </table>
+  <p class="diff">Varianta B přinese za rok o&nbsp;<b>1,92 mld. Kč</b> víc než A&nbsp;(3×)</p>
+  <p class="note"><b>Jak jsme počítali:</b> [velikost skupiny × loňský posun × plán na osobu]. Každý výpočet musí jít zopakovat ze zdrojů v&nbsp;patičce.</p>
+ </section>
+
+ <div class="ask" style="margin-top:10px">
+  <small>Zadání, které od [kdo rozhoduje] potřebujeme</small>
+  <h3>[Rozhodovací otázka jako jedna věta]?</h3>
+  <div class="opts">
+   <div class="op"><span class="box"></span><span><b>Varianta A:</b> [název]</span></div>
+   <div class="op"><span class="box"></span><span><b>Varianta B:</b> [název]</span></div>
+  </div>
+ </div>
+ <footer class="ft"><span>Zdroje: [doplnit zdroje dat a období] · <b>Ukázková data</b></span><span>Interní</span></footer>
+</div>
+</main></div>
+<script>{const w=document.getElementById("w");const fit=()=>{const k=Math.min(1,(document.documentElement.clientWidth-16)/1240);w.style.transform=k<1?`scale(${k})`:"";w.style.marginLeft=k<1?"8px":"auto";document.body.style.height=k<1?(1754*k+16)+"px":"";};addEventListener("resize",fit);fit();}</script>
+</body></html>

@@ -1,0 +1,1826 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-10-24T10:30:00Z"
+ },
+ "title": "FutureBanker",
+ "namespace": "FutureBanker",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Loga",
+  "Ikony",
+  "3D-objekty",
+  "Mockupy",
+  "Postavy",
+  "Bubliny",
+  "Ramecky"
+ ],
+ "assetGroups": {
+  "Loga": {
+   "name": "Loga",
+   "tile": "l",
+   "order": [
+    "sit-mark-bila.png",
+    "sit-mark-teal.png",
+    "sit-glow.png",
+    "erste-group-bila.png",
+    "ceska-sporitelna-bila.svg"
+   ],
+   "files": {
+    "sit-mark-bila.png": {
+     "name": "sit-mark-bila.png",
+     "blob": "1933ce7193c5b358bf62b1e11a7f00fc",
+     "size": 61840,
+     "type": "image/png"
+    },
+    "sit-mark-teal.png": {
+     "name": "sit-mark-teal.png",
+     "blob": "6c926d92059c5ad02fa44308d20172d2",
+     "size": 150123,
+     "type": "image/png"
+    },
+    "sit-glow.png": {
+     "name": "sit-glow.png",
+     "blob": "e1abdd8884080eaaab13d998a7fbc64b",
+     "size": 114512,
+     "type": "image/png"
+    },
+    "ceska-sporitelna-bila.svg": {
+     "name": "ceska-sporitelna-bila.svg",
+     "blob": "5ae764873361caa8ced6161a2de9a468",
+     "size": 7554,
+     "type": "image/svg+xml"
+    },
+    "erste-group-bila.png": {
+     "name": "erste-group-bila.png",
+     "blob": "8ffeb5e9b8be9a9df99f6882306a74b7",
+     "size": 14415,
+     "type": "image/png"
+    }
+   }
+  },
+  "Ikony": {
+   "name": "Ikony",
+   "tile": "s",
+   "order": [
+    "ikona-lide.svg",
+    "ikona-uzivatel.svg",
+    "ikona-sluchatka.svg",
+    "ikona-pece.svg",
+    "ikona-odeslat.svg",
+    "ikona-predani.svg",
+    "ikona-chat.svg",
+    "ikona-megafon.svg",
+    "ikona-telefon.svg",
+    "ikona-podani-ruky.svg",
+    "ikona-cil.svg",
+    "ikona-zvonek.svg",
+    "ikona-napad.svg",
+    "ikona-raketa.svg",
+    "ikona-pohar.svg",
+    "ikona-hvezda.svg",
+    "ikona-hotovo.svg",
+    "ikona-vlajka.svg",
+    "ikona-varovani.svg",
+    "ikona-otazka.svg",
+    "ikona-obnovit.svg",
+    "ikona-tok.svg",
+    "ikona-organizace.svg",
+    "ikona-vetveni.svg",
+    "ikona-trend.svg",
+    "ikona-graf-rust.svg",
+    "ikona-graf-kolac.svg",
+    "ikona-meric.svg",
+    "ikona-nastaveni.svg",
+    "ikona-banka.svg",
+    "ikona-mince.svg",
+    "ikona-karta.svg",
+    "ikona-pytel.svg",
+    "ikona-trezor.svg",
+    "ikona-penezenka.svg",
+    "ikona-stit.svg",
+    "ikona-kalkulacka.svg",
+    "ikona-kalendar.svg",
+    "ikona-hodiny.svg",
+    "ikona-dokument.svg",
+    "ikona-skoleni.svg",
+    "ikona-ukol-hotovo.svg",
+    "ikona-kniha.svg",
+    "ikona-hledat.svg",
+    "ikona-tablet.svg",
+    "ikona-prezentace.svg",
+    "ikona-notebook.svg",
+    "ikona-aplikace.svg",
+    "ikona-domov.svg",
+    "ikona-misto.svg"
+   ],
+   "files": {
+    "ikona-lide.svg": {
+     "name": "ikona-lide.svg",
+     "blob": "d39d29a55a4d8fc6ec55992c32fe7bd2",
+     "size": 2119,
+     "type": "image/svg+xml"
+    },
+    "ikona-uzivatel.svg": {
+     "name": "ikona-uzivatel.svg",
+     "blob": "b7f3d31d769d43debbb97b96f59b73c5",
+     "size": 866,
+     "type": "image/svg+xml"
+    },
+    "ikona-sluchatka.svg": {
+     "name": "ikona-sluchatka.svg",
+     "blob": "20ad809c4846a46010c065fbb7a9b88c",
+     "size": 1550,
+     "type": "image/svg+xml"
+    },
+    "ikona-pece.svg": {
+     "name": "ikona-pece.svg",
+     "blob": "906d9456c0316340a78a7f74656ba41b",
+     "size": 2166,
+     "type": "image/svg+xml"
+    },
+    "ikona-odeslat.svg": {
+     "name": "ikona-odeslat.svg",
+     "blob": "1abbbc35a9f5a51162fda463a6ceef6c",
+     "size": 1010,
+     "type": "image/svg+xml"
+    },
+    "ikona-predani.svg": {
+     "name": "ikona-predani.svg",
+     "blob": "5489c58584234e1b8992a3953dc9fb5f",
+     "size": 2182,
+     "type": "image/svg+xml"
+    },
+    "ikona-chat.svg": {
+     "name": "ikona-chat.svg",
+     "blob": "bb5843f7e9e2f17ceafbcea8182c4ce4",
+     "size": 1530,
+     "type": "image/svg+xml"
+    },
+    "ikona-megafon.svg": {
+     "name": "ikona-megafon.svg",
+     "blob": "60d749d16776605d64a60f130e9d786f",
+     "size": 920,
+     "type": "image/svg+xml"
+    },
+    "ikona-telefon.svg": {
+     "name": "ikona-telefon.svg",
+     "blob": "f431759fcc75229dc0a4dcb687e67e30",
+     "size": 1147,
+     "type": "image/svg+xml"
+    },
+    "ikona-podani-ruky.svg": {
+     "name": "ikona-podani-ruky.svg",
+     "blob": "a3e5244dfeb2d6da20de0b6b7788cf84",
+     "size": 3353,
+     "type": "image/svg+xml"
+    },
+    "ikona-cil.svg": {
+     "name": "ikona-cil.svg",
+     "blob": "a9203970e3696d7b5fdff156ab388ae3",
+     "size": 2044,
+     "type": "image/svg+xml"
+    },
+    "ikona-zvonek.svg": {
+     "name": "ikona-zvonek.svg",
+     "blob": "e9ca541f5df8572357467e77b12cbba5",
+     "size": 1450,
+     "type": "image/svg+xml"
+    },
+    "ikona-napad.svg": {
+     "name": "ikona-napad.svg",
+     "blob": "824a36a97fd1d8d226c04d07fd571543",
+     "size": 1720,
+     "type": "image/svg+xml"
+    },
+    "ikona-raketa.svg": {
+     "name": "ikona-raketa.svg",
+     "blob": "dc69b0d4f25217b7196a8d7c7fe0b7d6",
+     "size": 2350,
+     "type": "image/svg+xml"
+    },
+    "ikona-pohar.svg": {
+     "name": "ikona-pohar.svg",
+     "blob": "f9677bd6c15cf6f5852e9bc87e0031bb",
+     "size": 1150,
+     "type": "image/svg+xml"
+    },
+    "ikona-hvezda.svg": {
+     "name": "ikona-hvezda.svg",
+     "blob": "564cc327fadfb1953b05476bbb4dcafc",
+     "size": 1562,
+     "type": "image/svg+xml"
+    },
+    "ikona-hotovo.svg": {
+     "name": "ikona-hotovo.svg",
+     "blob": "c3b11e40e64a691b7ee5655108579197",
+     "size": 884,
+     "type": "image/svg+xml"
+    },
+    "ikona-vlajka.svg": {
+     "name": "ikona-vlajka.svg",
+     "blob": "74b2e3332433a4115aa593c97f3ec872",
+     "size": 735,
+     "type": "image/svg+xml"
+    },
+    "ikona-varovani.svg": {
+     "name": "ikona-varovani.svg",
+     "blob": "2800b29a4a662871123042ccb39be8d3",
+     "size": 1291,
+     "type": "image/svg+xml"
+    },
+    "ikona-otazka.svg": {
+     "name": "ikona-otazka.svg",
+     "blob": "122a38f8d74739bd75ee5668a6fa3e4a",
+     "size": 1207,
+     "type": "image/svg+xml"
+    },
+    "ikona-obnovit.svg": {
+     "name": "ikona-obnovit.svg",
+     "blob": "70a1f99b2747e6006c3e6502d43de92f",
+     "size": 1731,
+     "type": "image/svg+xml"
+    },
+    "ikona-tok.svg": {
+     "name": "ikona-tok.svg",
+     "blob": "164740c2b9efe18d5ad28825eb659fda",
+     "size": 2382,
+     "type": "image/svg+xml"
+    },
+    "ikona-organizace.svg": {
+     "name": "ikona-organizace.svg",
+     "blob": "32c03e6d2fe3aefd09f9a54fe82add2a",
+     "size": 1892,
+     "type": "image/svg+xml"
+    },
+    "ikona-vetveni.svg": {
+     "name": "ikona-vetveni.svg",
+     "blob": "34b8af09fedd2971f2d49ddd936c349c",
+     "size": 1606,
+     "type": "image/svg+xml"
+    },
+    "ikona-trend.svg": {
+     "name": "ikona-trend.svg",
+     "blob": "58c9e0a3414abd315481b3a75bb01933",
+     "size": 989,
+     "type": "image/svg+xml"
+    },
+    "ikona-graf-rust.svg": {
+     "name": "ikona-graf-rust.svg",
+     "blob": "6ad0925905531e4e4f1b0ea37da3364c",
+     "size": 1708,
+     "type": "image/svg+xml"
+    },
+    "ikona-graf-kolac.svg": {
+     "name": "ikona-graf-kolac.svg",
+     "blob": "484407434a3be3815797b8721fefcf1f",
+     "size": 750,
+     "type": "image/svg+xml"
+    },
+    "ikona-meric.svg": {
+     "name": "ikona-meric.svg",
+     "blob": "8d138776dfe2f4e7baf82ceb4a568cab",
+     "size": 859,
+     "type": "image/svg+xml"
+    },
+    "ikona-nastaveni.svg": {
+     "name": "ikona-nastaveni.svg",
+     "blob": "c35597b0c063da26ad7769e443b39d61",
+     "size": 2749,
+     "type": "image/svg+xml"
+    },
+    "ikona-banka.svg": {
+     "name": "ikona-banka.svg",
+     "blob": "537a1cdf934f4e385774d06d9907ffcf",
+     "size": 1136,
+     "type": "image/svg+xml"
+    },
+    "ikona-mince.svg": {
+     "name": "ikona-mince.svg",
+     "blob": "7fb24d28d3ee5a942190f24c55dd22c9",
+     "size": 1831,
+     "type": "image/svg+xml"
+    },
+    "ikona-karta.svg": {
+     "name": "ikona-karta.svg",
+     "blob": "4cac4e9878eee40db02045370eec5134",
+     "size": 921,
+     "type": "image/svg+xml"
+    },
+    "ikona-pytel.svg": {
+     "name": "ikona-pytel.svg",
+     "blob": "f4f0bb6336b9c93efb5f6c1c8b65c957",
+     "size": 1409,
+     "type": "image/svg+xml"
+    },
+    "ikona-trezor.svg": {
+     "name": "ikona-trezor.svg",
+     "blob": "4547c8e4d3f2ee520da93c5dbdca2cea",
+     "size": 2622,
+     "type": "image/svg+xml"
+    },
+    "ikona-penezenka.svg": {
+     "name": "ikona-penezenka.svg",
+     "blob": "8301a61756a683307c990438e86b01c7",
+     "size": 1390,
+     "type": "image/svg+xml"
+    },
+    "ikona-stit.svg": {
+     "name": "ikona-stit.svg",
+     "blob": "c41d20ac1562b433e3e3269d2b8239d9",
+     "size": 704,
+     "type": "image/svg+xml"
+    },
+    "ikona-kalkulacka.svg": {
+     "name": "ikona-kalkulacka.svg",
+     "blob": "a0d3732f2e2de911cbcfdc6d367b140d",
+     "size": 2007,
+     "type": "image/svg+xml"
+    },
+    "ikona-kalendar.svg": {
+     "name": "ikona-kalendar.svg",
+     "blob": "bdd6f26fe38a35c10a58e76a5354195b",
+     "size": 1604,
+     "type": "image/svg+xml"
+    },
+    "ikona-hodiny.svg": {
+     "name": "ikona-hodiny.svg",
+     "blob": "38362c6ac9be7fe365c592134cc93773",
+     "size": 849,
+     "type": "image/svg+xml"
+    },
+    "ikona-dokument.svg": {
+     "name": "ikona-dokument.svg",
+     "blob": "edb4d0fdac2775af4930b45b3a8906e0",
+     "size": 1283,
+     "type": "image/svg+xml"
+    },
+    "ikona-skoleni.svg": {
+     "name": "ikona-skoleni.svg",
+     "blob": "04f79277654dc2b614ea93c0c94c1d4f",
+     "size": 982,
+     "type": "image/svg+xml"
+    },
+    "ikona-ukol-hotovo.svg": {
+     "name": "ikona-ukol-hotovo.svg",
+     "blob": "ffdee097cebf2c186d988a86e210ab5b",
+     "size": 1427,
+     "type": "image/svg+xml"
+    },
+    "ikona-kniha.svg": {
+     "name": "ikona-kniha.svg",
+     "blob": "93f964f8cfc43fff6b19d09c70f72a8d",
+     "size": 1388,
+     "type": "image/svg+xml"
+    },
+    "ikona-hledat.svg": {
+     "name": "ikona-hledat.svg",
+     "blob": "1e41ea1e4e94c5cfc811e76ea8f8555c",
+     "size": 735,
+     "type": "image/svg+xml"
+    },
+    "ikona-tablet.svg": {
+     "name": "ikona-tablet.svg",
+     "blob": "f3e5b43a18a2437758dc1ecea1098f7a",
+     "size": 850,
+     "type": "image/svg+xml"
+    },
+    "ikona-prezentace.svg": {
+     "name": "ikona-prezentace.svg",
+     "blob": "6e464971b211e4a0df3ef679703e04c0",
+     "size": 1141,
+     "type": "image/svg+xml"
+    },
+    "ikona-notebook.svg": {
+     "name": "ikona-notebook.svg",
+     "blob": "49fd7afcdaa03e9ebeb1e368709c90b8",
+     "size": 943,
+     "type": "image/svg+xml"
+    },
+    "ikona-aplikace.svg": {
+     "name": "ikona-aplikace.svg",
+     "blob": "e734634649e402e21699d86944953f85",
+     "size": 3847,
+     "type": "image/svg+xml"
+    },
+    "ikona-domov.svg": {
+     "name": "ikona-domov.svg",
+     "blob": "9174a058351e5737c40e02fa964ef48f",
+     "size": 681,
+     "type": "image/svg+xml"
+    },
+    "ikona-misto.svg": {
+     "name": "ikona-misto.svg",
+     "blob": "77049e91f14238bdb19e1492f0536fb8",
+     "size": 962,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "3D-objekty": {
+   "name": "3D-objekty",
+   "tile": "m",
+   "order": [
+    "aktovka.png",
+    "banka-george.png",
+    "bankovky-bez-loga.png",
+    "bankovky-george.png",
+    "bankovky.png",
+    "budovy.png",
+    "chat-napad.png",
+    "chat-otazka.png",
+    "chat.png",
+    "darek.png",
+    "destnik-plus.png",
+    "destnik.png",
+    "dokument-hotovo-modry.png",
+    "dokument-hotovo-zeleny.png",
+    "dokumenty.png",
+    "dum-kere.png",
+    "dum-sporeni.png",
+    "dum.png",
+    "fotoaparat.png",
+    "george-mince-azurova.png",
+    "george-mince-fialova.png",
+    "george-mince-play.png",
+    "globus-smena.png",
+    "globus.png",
+    "graf-kolac-mince.png",
+    "graf-kolac.png",
+    "graf-plosny-oranzovy.png",
+    "graf-plosny.png",
+    "graf-sloupce-volny.png",
+    "graf-sloupce.png",
+    "hotovo.png",
+    "hrnek.png",
+    "kalendar-hotovo.png",
+    "kalkulacka-fialova.png",
+    "kalkulacka.png",
+    "karta-premium.png",
+    "karty-debetni.png",
+    "karty-kreditni.png",
+    "kolo.png",
+    "kompas.png",
+    "konektor.png",
+    "kostky-mince.png",
+    "kostky.png",
+    "kufr.png",
+    "kurzor-fialovy.png",
+    "kurzor-modry.png",
+    "kvetina-mince.png",
+    "lekarnicka.png",
+    "letadlo.png",
+    "lupa.png",
+    "medaile.png",
+    "mince-diamant.png",
+    "mince-euro-dolar.png",
+    "mince-list.png",
+    "mince-nanuk.png",
+    "mince-plus.png",
+    "mince-zelene.png",
+    "odznak-hvezda.png",
+    "okno-graf.png",
+    "okno-lupa.png",
+    "penezenka.png",
+    "platebni-terminal.png",
+    "podpis.png",
+    "pracka.png",
+    "presypaci-hodiny.png",
+    "pytel-mince.png",
+    "raketa.png",
+    "robot-rameno.png",
+    "schranka-mince.png",
+    "server-chyba.png",
+    "sklenice-mince.png",
+    "srdce-tep.png",
+    "srdce.png",
+    "stit-hotovo-modry.png",
+    "stit-hotovo.png",
+    "stit-mince-george.png",
+    "stit-mince.png",
+    "tasky.png",
+    "telefon-george-deti.png",
+    "telefon-karta-fialova.png",
+    "telefon-karta-modra.png",
+    "telefon.png",
+    "terc.png",
+    "trezor.png",
+    "uzivatel-george.png",
+    "uzivatel-plus.png",
+    "valecek-tyrkysovy.png",
+    "valecek.png",
+    "varovani.png",
+    "vaza-rozbita.png",
+    "volant.png",
+    "zamek.png",
+    "zlate-slitky.png",
+    "mince-zlata.png",
+    "mince-zlata-bok.png",
+    "mince-zlata-sikma.png",
+    "mince-zlata-celni.png",
+    "mince-zlate.png",
+    "hvezdicka-oranzova.png",
+    "hvezdicka-fialova.png",
+    "hvezdicky-modre.png",
+    "bublina.png",
+    "banka.png",
+    "bankovky-euro.png",
+    "george-mince-modra.png",
+    "mince-stribrna.png",
+    "monitor.png",
+    "notebook-zamek.png",
+    "prasatko.png",
+    "ruka-mince.png",
+    "taska-jidlo.png",
+    "telefon-george.png",
+    "tenisky.png",
+    "vstupenka.png",
+    "george-mince-hvezda.png",
+    "george-mince-pin.png",
+    "padak.png",
+    "telefon-hvezda.png",
+    "telefon-varovani.png",
+    "telefon-zvonek.png",
+    "zvonek.png"
+   ],
+   "files": {
+    "aktovka.png": {
+     "name": "aktovka.png",
+     "blob": "3434978816f7a033b895de29d77f86a8",
+     "size": 1746844,
+     "type": "image/png"
+    },
+    "banka-george.png": {
+     "name": "banka-george.png",
+     "blob": "7bb9d61ddf2729f63180868688fd5450",
+     "size": 1377680,
+     "type": "image/png"
+    },
+    "bankovky-george.png": {
+     "name": "bankovky-george.png",
+     "blob": "ddc56b5bfbe32d2be326f3a47f46954e",
+     "size": 1484402,
+     "type": "image/png"
+    },
+    "budovy.png": {
+     "name": "budovy.png",
+     "blob": "ebec8574c3d097cd7f458c39bc63a2cb",
+     "size": 1541847,
+     "type": "image/png"
+    },
+    "chat-napad.png": {
+     "name": "chat-napad.png",
+     "blob": "f586a7215abde48e07bc9b086fd5a49c",
+     "size": 1166296,
+     "type": "image/png"
+    },
+    "chat-otazka.png": {
+     "name": "chat-otazka.png",
+     "blob": "f41eedf186590e52f9329bbbf2b48697",
+     "size": 893694,
+     "type": "image/png"
+    },
+    "destnik.png": {
+     "name": "destnik.png",
+     "blob": "c596ea0ddf231b1bfb7d8205302c8945",
+     "size": 1074870,
+     "type": "image/png"
+    },
+    "dokument-hotovo-modry.png": {
+     "name": "dokument-hotovo-modry.png",
+     "blob": "7a2c0178f8991e77f3398a2bb0debfc6",
+     "size": 2902555,
+     "type": "image/png"
+    },
+    "dokument-hotovo-zeleny.png": {
+     "name": "dokument-hotovo-zeleny.png",
+     "blob": "0ef0e0ba2885c515d282a1b0235f751b",
+     "size": 3632121,
+     "type": "image/png"
+    },
+    "dokumenty.png": {
+     "name": "dokumenty.png",
+     "blob": "454b25b3d6defb1bf551e90ba1e63221",
+     "size": 1558317,
+     "type": "image/png"
+    },
+    "dum-kere.png": {
+     "name": "dum-kere.png",
+     "blob": "65475af5492c7c704f68d7e23a839321",
+     "size": 1435547,
+     "type": "image/png"
+    },
+    "dum-sporeni.png": {
+     "name": "dum-sporeni.png",
+     "blob": "ea7376a91cd8cc57345cce7e471f46c8",
+     "size": 3101318,
+     "type": "image/png"
+    },
+    "dum.png": {
+     "name": "dum.png",
+     "blob": "0aa3a4ae408845a888634c15e5e8f1fb",
+     "size": 2964838,
+     "type": "image/png"
+    },
+    "george-mince-azurova.png": {
+     "name": "george-mince-azurova.png",
+     "blob": "b85b245034936fbb59045b7eb0f08be0",
+     "size": 1407947,
+     "type": "image/png"
+    },
+    "george-mince-fialova.png": {
+     "name": "george-mince-fialova.png",
+     "blob": "11eb237076782325ca006f05ea48991d",
+     "size": 3919845,
+     "type": "image/png"
+    },
+    "george-mince-play.png": {
+     "name": "george-mince-play.png",
+     "blob": "41c5964675fd6160565c289240105322",
+     "size": 1402399,
+     "type": "image/png"
+    },
+    "globus.png": {
+     "name": "globus.png",
+     "blob": "52bd5718adfa4b1fd2503a5691cc9cde",
+     "size": 1827144,
+     "type": "image/png"
+    },
+    "graf-kolac-mince.png": {
+     "name": "graf-kolac-mince.png",
+     "blob": "4aad40143cfd01885ac4818b1f10c86b",
+     "size": 1577168,
+     "type": "image/png"
+    },
+    "graf-plosny.png": {
+     "name": "graf-plosny.png",
+     "blob": "8f5845292d64907b1f434daa27e30774",
+     "size": 1613072,
+     "type": "image/png"
+    },
+    "graf-sloupce-volny.png": {
+     "name": "graf-sloupce-volny.png",
+     "blob": "86e9462b3622f2842fd405c359fd61f2",
+     "size": 1335607,
+     "type": "image/png"
+    },
+    "graf-sloupce.png": {
+     "name": "graf-sloupce.png",
+     "blob": "240a3ad5ed704da27100f1ecd6019e8b",
+     "size": 1423994,
+     "type": "image/png"
+    },
+    "hrnek.png": {
+     "name": "hrnek.png",
+     "blob": "4a0759032b479eb8ca1ac7d4a5cc0820",
+     "size": 1333922,
+     "type": "image/png"
+    },
+    "kalendar-hotovo.png": {
+     "name": "kalendar-hotovo.png",
+     "blob": "a44cabb9d21e33fb987277fb8b84ce01",
+     "size": 1185016,
+     "type": "image/png"
+    },
+    "kalkulacka-fialova.png": {
+     "name": "kalkulacka-fialova.png",
+     "blob": "3fe5d35fd7ab93c801d2a7fb3e1171f8",
+     "size": 1454125,
+     "type": "image/png"
+    },
+    "kalkulacka.png": {
+     "name": "kalkulacka.png",
+     "blob": "337658c0e5e9f642e3a65c107a118373",
+     "size": 1806225,
+     "type": "image/png"
+    },
+    "karta-premium.png": {
+     "name": "karta-premium.png",
+     "blob": "b7fafa6ac361f9071a9708866b64ae24",
+     "size": 4008476,
+     "type": "image/png"
+    },
+    "karty-debetni.png": {
+     "name": "karty-debetni.png",
+     "blob": "c4552bf8f07bcf2fa83f0026eff9cbdd",
+     "size": 1562501,
+     "type": "image/png"
+    },
+    "karty-kreditni.png": {
+     "name": "karty-kreditni.png",
+     "blob": "84dbeb64d23667d3164234253e9d5a7b",
+     "size": 1023115,
+     "type": "image/png"
+    },
+    "kolo.png": {
+     "name": "kolo.png",
+     "blob": "cbd96fa8eb5b3b7eddbab9983a0db023",
+     "size": 1928754,
+     "type": "image/png"
+    },
+    "konektor.png": {
+     "name": "konektor.png",
+     "blob": "7b8cf25ba7c5b9d35098d34dcc3ed671",
+     "size": 619165,
+     "type": "image/png"
+    },
+    "kostky-mince.png": {
+     "name": "kostky-mince.png",
+     "blob": "8c952fa15699ad9e6e94953d66860407",
+     "size": 1085508,
+     "type": "image/png"
+    },
+    "kostky.png": {
+     "name": "kostky.png",
+     "blob": "1f16998d80602de434fb5cff6896fceb",
+     "size": 1331125,
+     "type": "image/png"
+    },
+    "kufr.png": {
+     "name": "kufr.png",
+     "blob": "4c267ffcf6991cc9c6956e90fb781227",
+     "size": 1309880,
+     "type": "image/png"
+    },
+    "kvetina-mince.png": {
+     "name": "kvetina-mince.png",
+     "blob": "0b5d1485b759c7d94fe399d6e172bf9f",
+     "size": 1133357,
+     "type": "image/png"
+    },
+    "lupa.png": {
+     "name": "lupa.png",
+     "blob": "9b066bf00e6ca3e2de31d794dc2e79a1",
+     "size": 999990,
+     "type": "image/png"
+    },
+    "mince-diamant.png": {
+     "name": "mince-diamant.png",
+     "blob": "f7bef82697ae9a5bbad90a51c713bda0",
+     "size": 3981373,
+     "type": "image/png"
+    },
+    "mince-euro-dolar.png": {
+     "name": "mince-euro-dolar.png",
+     "blob": "481fca597d98ddd4692285a9a1ab5403",
+     "size": 3860609,
+     "type": "image/png"
+    },
+    "mince-list.png": {
+     "name": "mince-list.png",
+     "blob": "f2303a0bd5112e10a91fe32f433534b8",
+     "size": 1700883,
+     "type": "image/png"
+    },
+    "mince-nanuk.png": {
+     "name": "mince-nanuk.png",
+     "blob": "61b6f7274a7ae57cc958ee5b8686ee10",
+     "size": 4350933,
+     "type": "image/png"
+    },
+    "mince-plus.png": {
+     "name": "mince-plus.png",
+     "blob": "8b78e2aa7e080c85ae7d7929addf779b",
+     "size": 3289768,
+     "type": "image/png"
+    },
+    "odznak-hvezda.png": {
+     "name": "odznak-hvezda.png",
+     "blob": "82c35eaa8e4a82f3df348790a0e77dcb",
+     "size": 1617570,
+     "type": "image/png"
+    },
+    "okno-graf.png": {
+     "name": "okno-graf.png",
+     "blob": "6047bb960cc1e52258396613b7dd69f0",
+     "size": 2189135,
+     "type": "image/png"
+    },
+    "penezenka.png": {
+     "name": "penezenka.png",
+     "blob": "0d1463e270b75db702063115e390155b",
+     "size": 1995336,
+     "type": "image/png"
+    },
+    "platebni-terminal.png": {
+     "name": "platebni-terminal.png",
+     "blob": "b635f66e9912c9c67e6e69d819392ba8",
+     "size": 1275639,
+     "type": "image/png"
+    },
+    "podpis.png": {
+     "name": "podpis.png",
+     "blob": "c2ca656b5ade7880373cfe18a8c7a2bc",
+     "size": 1392671,
+     "type": "image/png"
+    },
+    "pracka.png": {
+     "name": "pracka.png",
+     "blob": "af8819fbf159dc1ebca566ef2e4dffe0",
+     "size": 4994784,
+     "type": "image/png"
+    },
+    "presypaci-hodiny.png": {
+     "name": "presypaci-hodiny.png",
+     "blob": "9a82b7ac365b05977f8da7a577e2589a",
+     "size": 1108194,
+     "type": "image/png"
+    },
+    "robot-rameno.png": {
+     "name": "robot-rameno.png",
+     "blob": "8ecb601c6183c6e0551816da7c4643f5",
+     "size": 543157,
+     "type": "image/png"
+    },
+    "schranka-mince.png": {
+     "name": "schranka-mince.png",
+     "blob": "3f49ec8e76807f3fc658300d7303db77",
+     "size": 1248326,
+     "type": "image/png"
+    },
+    "server-chyba.png": {
+     "name": "server-chyba.png",
+     "blob": "9fd7fdaa19dc52bcc12fe8cb7a313a0d",
+     "size": 492410,
+     "type": "image/png"
+    },
+    "sklenice-mince.png": {
+     "name": "sklenice-mince.png",
+     "blob": "a5d0558f7adf5463e8905d88489b5e74",
+     "size": 1951056,
+     "type": "image/png"
+    },
+    "srdce-tep.png": {
+     "name": "srdce-tep.png",
+     "blob": "31f0c9a6888952ae132b81c05491f517",
+     "size": 1387366,
+     "type": "image/png"
+    },
+    "srdce.png": {
+     "name": "srdce.png",
+     "blob": "338424ee5f31404586bac3d8c3a5c331",
+     "size": 1327716,
+     "type": "image/png"
+    },
+    "stit-hotovo.png": {
+     "name": "stit-hotovo.png",
+     "blob": "d10be189e955462662da49c2ffd1d28f",
+     "size": 2145836,
+     "type": "image/png"
+    },
+    "stit-mince-george.png": {
+     "name": "stit-mince-george.png",
+     "blob": "7c3f7e1b4d8aea36dd8dafa42148a257",
+     "size": 3780296,
+     "type": "image/png"
+    },
+    "stit-mince.png": {
+     "name": "stit-mince.png",
+     "blob": "acc9f4145c9943caac707894465fe5aa",
+     "size": 1266222,
+     "type": "image/png"
+    },
+    "telefon-george-deti.png": {
+     "name": "telefon-george-deti.png",
+     "blob": "de7fc30e5e5b351cd921f737005374a1",
+     "size": 1413302,
+     "type": "image/png"
+    },
+    "telefon-karta-fialova.png": {
+     "name": "telefon-karta-fialova.png",
+     "blob": "df4a81fc837f459c0610d028a745d500",
+     "size": 3196921,
+     "type": "image/png"
+    },
+    "telefon-karta-modra.png": {
+     "name": "telefon-karta-modra.png",
+     "blob": "16f81b87274476314b6c519a10f1cccf",
+     "size": 2841186,
+     "type": "image/png"
+    },
+    "terc.png": {
+     "name": "terc.png",
+     "blob": "cf6a521449b31aae74dec80954e1cf23",
+     "size": 1821098,
+     "type": "image/png"
+    },
+    "trezor.png": {
+     "name": "trezor.png",
+     "blob": "b3c114d7d64843351018568b7251d11d",
+     "size": 1244414,
+     "type": "image/png"
+    },
+    "valecek-tyrkysovy.png": {
+     "name": "valecek-tyrkysovy.png",
+     "blob": "b8716fa2c3eb07570b139c7cabfb0cf2",
+     "size": 1057342,
+     "type": "image/png"
+    },
+    "valecek.png": {
+     "name": "valecek.png",
+     "blob": "354830ddc16aff6ad73c5c3dc9e91262",
+     "size": 837659,
+     "type": "image/png"
+    },
+    "varovani.png": {
+     "name": "varovani.png",
+     "blob": "3d7e0a9f7525bcab6a898394a9d37a92",
+     "size": 932210,
+     "type": "image/png"
+    },
+    "vaza-rozbita.png": {
+     "name": "vaza-rozbita.png",
+     "blob": "f081b9671f1b4786e0f9e718e0934f8c",
+     "size": 3478986,
+     "type": "image/png"
+    },
+    "volant.png": {
+     "name": "volant.png",
+     "blob": "d10ac93d433b47cc2e54055109098ad2",
+     "size": 1000042,
+     "type": "image/png"
+    },
+    "zlate-slitky.png": {
+     "name": "zlate-slitky.png",
+     "blob": "affc8992459a0f27a7e760999aaf9d7c",
+     "size": 1430863,
+     "type": "image/png"
+    },
+    "mince-zlata.png": {
+     "name": "mince-zlata.png",
+     "blob": "a450c3853ec76b3b0fd247b09e76a9ee",
+     "size": 1370065,
+     "type": "image/png"
+    },
+    "mince-zlata-bok.png": {
+     "name": "mince-zlata-bok.png",
+     "blob": "56dbe379f00c2aca7954e4570a30ca15",
+     "size": 872020,
+     "type": "image/png"
+    },
+    "mince-zlata-sikma.png": {
+     "name": "mince-zlata-sikma.png",
+     "blob": "23020a8464eee959148a0583c1116931",
+     "size": 863372,
+     "type": "image/png"
+    },
+    "mince-zlata-celni.png": {
+     "name": "mince-zlata-celni.png",
+     "blob": "b78a4d6286b931c6b09bfbde0fb67ff6",
+     "size": 1253188,
+     "type": "image/png"
+    },
+    "mince-zlate.png": {
+     "name": "mince-zlate.png",
+     "blob": "bfbf1ea342a99aeccc7d900d7419a3bb",
+     "size": 363433,
+     "type": "image/png"
+    },
+    "hvezdicka-oranzova.png": {
+     "name": "hvezdicka-oranzova.png",
+     "blob": "804a34488e1ceb75cae9073ef48e1d1c",
+     "size": 826121,
+     "type": "image/png"
+    },
+    "hvezdicka-fialova.png": {
+     "name": "hvezdicka-fialova.png",
+     "blob": "9d6b7644dec865521e56b3e2d15dd041",
+     "size": 1773651,
+     "type": "image/png"
+    },
+    "hvezdicky-modre.png": {
+     "name": "hvezdicky-modre.png",
+     "blob": "39cb84a9618c93b5a5cb9fe2749aaea9",
+     "size": 921817,
+     "type": "image/png"
+    },
+    "bublina.png": {
+     "name": "bublina.png",
+     "blob": "a28a21d30de8f8fbc299dae6970d84c3",
+     "size": 4764905,
+     "type": "image/png"
+    },
+    "banka.png": {
+     "name": "banka.png",
+     "blob": "eafd6fb69f68792403275fb6c39c0491",
+     "size": 61339,
+     "type": "image/png"
+    },
+    "bankovky-euro.png": {
+     "name": "bankovky-euro.png",
+     "blob": "f50d1cbf97cbaf22a4c56f884d1c3bad",
+     "size": 148635,
+     "type": "image/png"
+    },
+    "darek.png": {
+     "name": "darek.png",
+     "blob": "78d332cd310c6b6caf1c8e1bc8306d85",
+     "size": 1232475,
+     "type": "image/png"
+    },
+    "george-mince-modra.png": {
+     "name": "george-mince-modra.png",
+     "blob": "70b9b1bd19dc703bedb4d7f518c51931",
+     "size": 50381,
+     "type": "image/png"
+    },
+    "globus-smena.png": {
+     "name": "globus-smena.png",
+     "blob": "7c7444583704ff3cbadb8d043d95b620",
+     "size": 1090090,
+     "type": "image/png"
+    },
+    "graf-kolac.png": {
+     "name": "graf-kolac.png",
+     "blob": "4c67e874ed7827f784e57556699961e9",
+     "size": 1175951,
+     "type": "image/png"
+    },
+    "kompas.png": {
+     "name": "kompas.png",
+     "blob": "c46120b3462c3fb99471fad062a05a1e",
+     "size": 958660,
+     "type": "image/png"
+    },
+    "letadlo.png": {
+     "name": "letadlo.png",
+     "blob": "e022bba71beab2a587a82fa47d9c3f98",
+     "size": 849757,
+     "type": "image/png"
+    },
+    "medaile.png": {
+     "name": "medaile.png",
+     "blob": "08907a8e7e60f2d1a8a956ba1a2c89b5",
+     "size": 1140258,
+     "type": "image/png"
+    },
+    "mince-stribrna.png": {
+     "name": "mince-stribrna.png",
+     "blob": "eecfc31e2921da43a603613371ac5618",
+     "size": 45566,
+     "type": "image/png"
+    },
+    "mince-zelene.png": {
+     "name": "mince-zelene.png",
+     "blob": "e9595f63a5ed99cd23ed91abf9cc39ff",
+     "size": 934142,
+     "type": "image/png"
+    },
+    "monitor.png": {
+     "name": "monitor.png",
+     "blob": "2e1650ae39a02408cfe1cfc21e34b3bb",
+     "size": 70583,
+     "type": "image/png"
+    },
+    "notebook-zamek.png": {
+     "name": "notebook-zamek.png",
+     "blob": "bb74c29dd6b526b6a5404db2f3406ea4",
+     "size": 96301,
+     "type": "image/png"
+    },
+    "prasatko.png": {
+     "name": "prasatko.png",
+     "blob": "5ad04e0251205b72afd43553f241d51d",
+     "size": 112050,
+     "type": "image/png"
+    },
+    "ruka-mince.png": {
+     "name": "ruka-mince.png",
+     "blob": "6b19d339a4c67e2b43394ffcabdbcd6d",
+     "size": 225794,
+     "type": "image/png"
+    },
+    "taska-jidlo.png": {
+     "name": "taska-jidlo.png",
+     "blob": "a393fa4eecc059ad93463a5508317d60",
+     "size": 188021,
+     "type": "image/png"
+    },
+    "telefon-george.png": {
+     "name": "telefon-george.png",
+     "blob": "67a1e12fd76f51da3cc378e96c7724fc",
+     "size": 147926,
+     "type": "image/png"
+    },
+    "tenisky.png": {
+     "name": "tenisky.png",
+     "blob": "def6cdb38df8f59b779d2c57e74beab1",
+     "size": 201473,
+     "type": "image/png"
+    },
+    "vstupenka.png": {
+     "name": "vstupenka.png",
+     "blob": "faa8db87d56f6f89128247b495def290",
+     "size": 147082,
+     "type": "image/png"
+    },
+    "bankovky.png": {
+     "name": "bankovky.png",
+     "blob": "09f9581ac838e16ad5e1d987029e2600",
+     "size": 963493,
+     "type": "image/png"
+    },
+    "chat.png": {
+     "name": "chat.png",
+     "blob": "155be04730b11d486eb189c2c493256f",
+     "size": 1404533,
+     "type": "image/png"
+    },
+    "george-mince-hvezda.png": {
+     "name": "george-mince-hvezda.png",
+     "blob": "fa6c5e7e9d21f755aca968450b2982dd",
+     "size": 21271,
+     "type": "image/png"
+    },
+    "george-mince-pin.png": {
+     "name": "george-mince-pin.png",
+     "blob": "c6ec605a99e848c917fcb3d2686d6271",
+     "size": 25840,
+     "type": "image/png"
+    },
+    "okno-lupa.png": {
+     "name": "okno-lupa.png",
+     "blob": "64247e442c7cedf1f81dcad81e171a0d",
+     "size": 1746074,
+     "type": "image/png"
+    },
+    "padak.png": {
+     "name": "padak.png",
+     "blob": "cc07fdc381e5a563deb44e34cfa50b36",
+     "size": 17095,
+     "type": "image/png"
+    },
+    "telefon-hvezda.png": {
+     "name": "telefon-hvezda.png",
+     "blob": "5fdc267717010c8aa974b51fe2319298",
+     "size": 19301,
+     "type": "image/png"
+    },
+    "telefon-varovani.png": {
+     "name": "telefon-varovani.png",
+     "blob": "0da6779dc99ffbd7d94b3a3b66fb7a7e",
+     "size": 16117,
+     "type": "image/png"
+    },
+    "telefon-zvonek.png": {
+     "name": "telefon-zvonek.png",
+     "blob": "a4911382891576a5d95a1df0fc363400",
+     "size": 17422,
+     "type": "image/png"
+    },
+    "telefon.png": {
+     "name": "telefon.png",
+     "blob": "9d7ad65e7a6475ea7bb37f5bfe953009",
+     "size": 968957,
+     "type": "image/png"
+    },
+    "zvonek.png": {
+     "name": "zvonek.png",
+     "blob": "b6e5f5ec3561ffc5779df48812db79b6",
+     "size": 18970,
+     "type": "image/png"
+    },
+    "fotoaparat.png": {
+     "name": "fotoaparat.png",
+     "blob": "3066757bde0c5c000841d53ba01ad6fe",
+     "size": 1120648,
+     "type": "image/png"
+    },
+    "hotovo.png": {
+     "name": "hotovo.png",
+     "blob": "0a8944dbada16d9be5efd8ebaebfcfe3",
+     "size": 1030796,
+     "type": "image/png"
+    },
+    "pytel-mince.png": {
+     "name": "pytel-mince.png",
+     "blob": "9b99c41998f7dd9db7abb5d7e7e7e08d",
+     "size": 928639,
+     "type": "image/png"
+    },
+    "kurzor-fialovy.png": {
+     "name": "kurzor-fialovy.png",
+     "blob": "df3d33f8e4859cc368506ff005760aa3",
+     "size": 674679,
+     "type": "image/png"
+    },
+    "kurzor-modry.png": {
+     "name": "kurzor-modry.png",
+     "blob": "8ca04074c2ce219b8ca067e4d0aee024",
+     "size": 628201,
+     "type": "image/png"
+    },
+    "lekarnicka.png": {
+     "name": "lekarnicka.png",
+     "blob": "eb000bb9f8381722e68d8b05d47d4d55",
+     "size": 1345443,
+     "type": "image/png"
+    },
+    "graf-plosny-oranzovy.png": {
+     "name": "graf-plosny-oranzovy.png",
+     "blob": "87c613a2e263608b95ae414cbf735c4b",
+     "size": 879779,
+     "type": "image/png"
+    },
+    "zamek.png": {
+     "name": "zamek.png",
+     "blob": "f00c910ca9dc059e1d30064f8c83d161",
+     "size": 613030,
+     "type": "image/png"
+    },
+    "bankovky-bez-loga.png": {
+     "name": "bankovky-bez-loga.png",
+     "blob": "7144c6d3d380b7ab9d4c8faf390df4e4",
+     "size": 979598,
+     "type": "image/png"
+    },
+    "raketa.png": {
+     "name": "raketa.png",
+     "blob": "a62e147088083580f4cfffffbeec0bcc",
+     "size": 847527,
+     "type": "image/png"
+    },
+    "stit-hotovo-modry.png": {
+     "name": "stit-hotovo-modry.png",
+     "blob": "4f0a96c3f70496920f080b639c087128",
+     "size": 1424720,
+     "type": "image/png"
+    },
+    "tasky.png": {
+     "name": "tasky.png",
+     "blob": "a822f3d60f5ff53c08840ebaf4e8af38",
+     "size": 1134112,
+     "type": "image/png"
+    },
+    "destnik-plus.png": {
+     "name": "destnik-plus.png",
+     "blob": "f1cca911d909a2e640f0529cfdedfc1b",
+     "size": 877434,
+     "type": "image/png"
+    },
+    "uzivatel-plus.png": {
+     "name": "uzivatel-plus.png",
+     "blob": "48a64a6d1ca8bbb70ba5354c4f6b5f95",
+     "size": 915853,
+     "type": "image/png"
+    },
+    "uzivatel-george.png": {
+     "name": "uzivatel-george.png",
+     "blob": "e437d1c1af6e906098da8cfa7664ec61",
+     "size": 917481,
+     "type": "image/png"
+    }
+   }
+  },
+  "Postavy": {
+   "name": "Postavy",
+   "tile": "l",
+   "order": [
+    "banker-tablet.png",
+    "banker-neutralni.png",
+    "banker-zkrizene-ruce.png",
+    "banker-otevrene-dlane.png",
+    "banker-ruka-nahoru.png",
+    "banker-ukazuje.png",
+    "ceslav-portret.png",
+    "ceslav-neutralni.png",
+    "ceslav-tablet.png",
+    "ceslav-zkrizene-ruce.png",
+    "ceslav-otevrene-dlane.png"
+   ],
+   "files": {
+    "banker-neutralni.png": {
+     "name": "banker-neutralni.png",
+     "blob": "8c5043407f194c92536362c5b1a0d428",
+     "size": 691338,
+     "type": "image/png"
+    },
+    "banker-zkrizene-ruce.png": {
+     "name": "banker-zkrizene-ruce.png",
+     "blob": "1482fa110ba39bddc7111a2fb718e67b",
+     "size": 568590,
+     "type": "image/png"
+    },
+    "banker-otevrene-dlane.png": {
+     "name": "banker-otevrene-dlane.png",
+     "blob": "8c343a13b844c7cc7e9fc18721d72eed",
+     "size": 791404,
+     "type": "image/png"
+    },
+    "banker-ruka-nahoru.png": {
+     "name": "banker-ruka-nahoru.png",
+     "blob": "19108ec901f28f6975ba115c1e7ddbc9",
+     "size": 773125,
+     "type": "image/png"
+    },
+    "banker-ukazuje.png": {
+     "name": "banker-ukazuje.png",
+     "blob": "1e2257f632c3c814cef1c7ad037ae699",
+     "size": 592582,
+     "type": "image/png"
+    },
+    "ceslav-portret.png": {
+     "name": "ceslav-portret.png",
+     "blob": "5394353041635ddef6c9a0d1ba18f935",
+     "size": 3143281,
+     "type": "image/png"
+    },
+    "ceslav-neutralni.png": {
+     "name": "ceslav-neutralni.png",
+     "blob": "40ac126a0921263ae974bcbbbee9f418",
+     "size": 3416400,
+     "type": "image/png"
+    },
+    "ceslav-tablet.png": {
+     "name": "ceslav-tablet.png",
+     "blob": "c09adef92d31113384b6de54f5c1c5ac",
+     "size": 2477896,
+     "type": "image/png"
+    },
+    "ceslav-zkrizene-ruce.png": {
+     "name": "ceslav-zkrizene-ruce.png",
+     "blob": "3da756318607335dd70d76b40db70e78",
+     "size": 2400224,
+     "type": "image/png"
+    },
+    "ceslav-otevrene-dlane.png": {
+     "name": "ceslav-otevrene-dlane.png",
+     "blob": "ed7c5b3e7c000ac741fdac6c1ed81188",
+     "size": 2488842,
+     "type": "image/png"
+    },
+    "banker-tablet.png": {
+     "name": "banker-tablet.png",
+     "blob": "b4d4d86e040e59422c716c08ceb0f52f",
+     "size": 2215289,
+     "type": "image/png"
+    }
+   }
+  },
+  "Bubliny": {
+   "name": "Bubliny",
+   "tile": "m",
+   "order": [
+    "bublina-hero.png",
+    "bublina-prechod-a.png",
+    "bublina-prechod-b.png",
+    "bublina-kruh-modra.png",
+    "bublina-kruh-modra-mekka.png",
+    "bublina-kruh-teal.png",
+    "bublina-kruh-teal-mekka.png",
+    "bublina-kruh-oranzova.png",
+    "bublina-kruh-oranzova-mekka.png",
+    "bublina-kruh-navy.png",
+    "bublina-kruh-navy-mekka.png",
+    "bublina-oblazek-modra.png",
+    "bublina-oblazek-teal.png",
+    "bublina-oblazek-oranzova.png",
+    "bublina-oblazek-navy.png",
+    "bublina-trojuhelnik-modra.png",
+    "bublina-trojuhelnik-teal.png",
+    "bublina-trojuhelnik-oranzova.png",
+    "bublina-trojuhelnik-navy.png",
+    "bublina-oval-modra-oranzova.png",
+    "bublina-oval-modra-navy.png",
+    "bublina-oval-oranzova-teal.png",
+    "bublina-oval-teal-modra.png",
+    "pruh-modry.png",
+    "pruh-teal.png",
+    "pruh-oranzovy.png",
+    "pruh-modra-oranzova.png",
+    "pruh-teal-modra.png",
+    "klin-modry.png",
+    "klin-teal.png",
+    "klin-oranzovy.png",
+    "roh-modry.png",
+    "roh-teal.png",
+    "roh-oranzovy.png",
+    "glow-linka-modra.png",
+    "glow-linka-teal.png",
+    "glow-linka-oranzova.png"
+   ],
+   "files": {
+    "bublina-hero.png": {
+     "name": "bublina-hero.png",
+     "blob": "d8f114cb30ed1005939ba2bfe4534764",
+     "size": 292934,
+     "type": "image/png"
+    },
+    "bublina-prechod-a.png": {
+     "name": "bublina-prechod-a.png",
+     "blob": "00afc58a16a00709564e59027fde38e0",
+     "size": 231058,
+     "type": "image/png"
+    },
+    "bublina-prechod-b.png": {
+     "name": "bublina-prechod-b.png",
+     "blob": "5deda042a109548d20a4afa271a6d069",
+     "size": 212004,
+     "type": "image/png"
+    },
+    "bublina-kruh-modra.png": {
+     "name": "bublina-kruh-modra.png",
+     "blob": "6293c598eb72e3bf9eab4d9d03ba2695",
+     "size": 284849,
+     "type": "image/png"
+    },
+    "bublina-kruh-modra-mekka.png": {
+     "name": "bublina-kruh-modra-mekka.png",
+     "blob": "28aa7e13897881681c1fe11df9c6b7ac",
+     "size": 162496,
+     "type": "image/png"
+    },
+    "bublina-kruh-teal.png": {
+     "name": "bublina-kruh-teal.png",
+     "blob": "d1f8acb7fc78e38e48d96c112f368504",
+     "size": 224021,
+     "type": "image/png"
+    },
+    "bublina-kruh-teal-mekka.png": {
+     "name": "bublina-kruh-teal-mekka.png",
+     "blob": "87da680527970a6517d155f331deed72",
+     "size": 134302,
+     "type": "image/png"
+    },
+    "bublina-kruh-oranzova.png": {
+     "name": "bublina-kruh-oranzova.png",
+     "blob": "b31b126aff7aa01d98b2759cd78ffbb6",
+     "size": 212962,
+     "type": "image/png"
+    },
+    "bublina-kruh-oranzova-mekka.png": {
+     "name": "bublina-kruh-oranzova-mekka.png",
+     "blob": "3162370fc6d76de7a6e52fd865c26be6",
+     "size": 123550,
+     "type": "image/png"
+    },
+    "bublina-kruh-navy.png": {
+     "name": "bublina-kruh-navy.png",
+     "blob": "4a3936ecefc5ba4cda9010a5630c93f1",
+     "size": 216773,
+     "type": "image/png"
+    },
+    "bublina-kruh-navy-mekka.png": {
+     "name": "bublina-kruh-navy-mekka.png",
+     "blob": "b6932deaffc69bf965ea24201c4c72f7",
+     "size": 125616,
+     "type": "image/png"
+    },
+    "bublina-oblazek-modra.png": {
+     "name": "bublina-oblazek-modra.png",
+     "blob": "5e09d64567b2c184bfeaa086b0bf108f",
+     "size": 473050,
+     "type": "image/png"
+    },
+    "bublina-oblazek-teal.png": {
+     "name": "bublina-oblazek-teal.png",
+     "blob": "a93afc48e6a8eafc23a04210322fbfa2",
+     "size": 370709,
+     "type": "image/png"
+    },
+    "bublina-oblazek-oranzova.png": {
+     "name": "bublina-oblazek-oranzova.png",
+     "blob": "897cf4ea87d0e2c873db712f78a21234",
+     "size": 448669,
+     "type": "image/png"
+    },
+    "bublina-oblazek-navy.png": {
+     "name": "bublina-oblazek-navy.png",
+     "blob": "c62355e605fcc0cd7e12b9d44ff8cca8",
+     "size": 454703,
+     "type": "image/png"
+    },
+    "bublina-trojuhelnik-modra.png": {
+     "name": "bublina-trojuhelnik-modra.png",
+     "blob": "b0a3a6b0fabdde5340936797cc5ca4e2",
+     "size": 491732,
+     "type": "image/png"
+    },
+    "bublina-trojuhelnik-teal.png": {
+     "name": "bublina-trojuhelnik-teal.png",
+     "blob": "94d9b2644ea4ded1b544eae84e4d463f",
+     "size": 384228,
+     "type": "image/png"
+    },
+    "bublina-trojuhelnik-oranzova.png": {
+     "name": "bublina-trojuhelnik-oranzova.png",
+     "blob": "065a2c14e25c4569b3611b3399d80f09",
+     "size": 475873,
+     "type": "image/png"
+    },
+    "bublina-trojuhelnik-navy.png": {
+     "name": "bublina-trojuhelnik-navy.png",
+     "blob": "4efe39c1382294b598f6dab1e0fee5e3",
+     "size": 480741,
+     "type": "image/png"
+    },
+    "bublina-oval-modra-oranzova.png": {
+     "name": "bublina-oval-modra-oranzova.png",
+     "blob": "f13bf29a36b466490690742e1afb804a",
+     "size": 104412,
+     "type": "image/png"
+    },
+    "bublina-oval-modra-navy.png": {
+     "name": "bublina-oval-modra-navy.png",
+     "blob": "2b33574a47419e7680b5819a608ff974",
+     "size": 86425,
+     "type": "image/png"
+    },
+    "bublina-oval-oranzova-teal.png": {
+     "name": "bublina-oval-oranzova-teal.png",
+     "blob": "78eadac48952f1cd5ef47a070e930726",
+     "size": 104805,
+     "type": "image/png"
+    },
+    "bublina-oval-teal-modra.png": {
+     "name": "bublina-oval-teal-modra.png",
+     "blob": "97d654d0d5f924ea7c8ea04f59551ce9",
+     "size": 76330,
+     "type": "image/png"
+    },
+    "pruh-modry.png": {
+     "name": "pruh-modry.png",
+     "blob": "28ea8d82599001e77fba95d44107d4b5",
+     "size": 176476,
+     "type": "image/png"
+    },
+    "pruh-teal.png": {
+     "name": "pruh-teal.png",
+     "blob": "65618ab8eab2848117391238f1a6361e",
+     "size": 145940,
+     "type": "image/png"
+    },
+    "pruh-oranzovy.png": {
+     "name": "pruh-oranzovy.png",
+     "blob": "10e0cec92580ef924692e72164c60b2a",
+     "size": 140640,
+     "type": "image/png"
+    },
+    "pruh-modra-oranzova.png": {
+     "name": "pruh-modra-oranzova.png",
+     "blob": "d8da4ea3931804a0777a0aa118472bc0",
+     "size": 128683,
+     "type": "image/png"
+    },
+    "pruh-teal-modra.png": {
+     "name": "pruh-teal-modra.png",
+     "blob": "4dfa6bca887e60e7b62db40ea7717d70",
+     "size": 58599,
+     "type": "image/png"
+    },
+    "klin-modry.png": {
+     "name": "klin-modry.png",
+     "blob": "1064c25b8474139ca3eae2a7d6f4d96a",
+     "size": 217250,
+     "type": "image/png"
+    },
+    "klin-teal.png": {
+     "name": "klin-teal.png",
+     "blob": "c0247561a70c4373db8bddcf3ebf617f",
+     "size": 175313,
+     "type": "image/png"
+    },
+    "klin-oranzovy.png": {
+     "name": "klin-oranzovy.png",
+     "blob": "74f3d743b959d39b33f84c34f3ba4f5f",
+     "size": 172581,
+     "type": "image/png"
+    },
+    "roh-modry.png": {
+     "name": "roh-modry.png",
+     "blob": "dd5d91e7dc2a59c9cd50f221ae130e67",
+     "size": 377412,
+     "type": "image/png"
+    },
+    "roh-teal.png": {
+     "name": "roh-teal.png",
+     "blob": "c096302a91c2e65f387fb0c820b19144",
+     "size": 298215,
+     "type": "image/png"
+    },
+    "roh-oranzovy.png": {
+     "name": "roh-oranzovy.png",
+     "blob": "241e3ea464cb7bc48a151fad98229982",
+     "size": 334065,
+     "type": "image/png"
+    },
+    "glow-linka-modra.png": {
+     "name": "glow-linka-modra.png",
+     "blob": "7a648b0138b5908809ff1b1cdc1c69cb",
+     "size": 13894,
+     "type": "image/png"
+    },
+    "glow-linka-teal.png": {
+     "name": "glow-linka-teal.png",
+     "blob": "865d57c2902e582570cf94e4bb0bc65f",
+     "size": 4718,
+     "type": "image/png"
+    },
+    "glow-linka-oranzova.png": {
+     "name": "glow-linka-oranzova.png",
+     "blob": "a31573a5ffaf5f659a44b46409f36c56",
+     "size": 13989,
+     "type": "image/png"
+    }
+   }
+  },
+  "Ramecky": {
+   "name": "Ramecky",
+   "tile": "m",
+   "order": [
+    "ramecek-modry-1x1.png",
+    "ramecek-modry-4x3.png",
+    "ramecek-modry-16x9.png",
+    "ramecek-modry-2x1.png",
+    "ramecek-modry-3x1.png",
+    "ramecek-modry-4x1.png",
+    "ramecek-modry-6x1.png",
+    "ramecek-ocelovy-1x1.png",
+    "ramecek-ocelovy-4x3.png",
+    "ramecek-ocelovy-16x9.png",
+    "ramecek-ocelovy-2x1.png",
+    "ramecek-ocelovy-3x1.png",
+    "ramecek-ocelovy-4x1.png",
+    "ramecek-ocelovy-6x1.png",
+    "ramecek-tmavy-1x1.png",
+    "ramecek-tmavy-4x3.png",
+    "ramecek-tmavy-16x9.png",
+    "ramecek-tmavy-2x1.png",
+    "ramecek-tmavy-3x1.png",
+    "ramecek-tmavy-4x1.png",
+    "ramecek-tmavy-6x1.png"
+   ],
+   "files": {
+    "ramecek-modry-1x1.png": {
+     "name": "ramecek-modry-1x1.png",
+     "blob": "f376d06253fa6f74b54b1a54651c4aef",
+     "size": 20924,
+     "type": "image/png"
+    },
+    "ramecek-modry-4x3.png": {
+     "name": "ramecek-modry-4x3.png",
+     "blob": "dd6f4b543c02ebeea625f5be4336b958",
+     "size": 25618,
+     "type": "image/png"
+    },
+    "ramecek-modry-16x9.png": {
+     "name": "ramecek-modry-16x9.png",
+     "blob": "dfeba2a26a21b6324ce8897a03e5d6ae",
+     "size": 23054,
+     "type": "image/png"
+    },
+    "ramecek-modry-2x1.png": {
+     "name": "ramecek-modry-2x1.png",
+     "blob": "ae5e7b015288886daa677b2b69b2a931",
+     "size": 22151,
+     "type": "image/png"
+    },
+    "ramecek-modry-3x1.png": {
+     "name": "ramecek-modry-3x1.png",
+     "blob": "9e75f85ecc836327cb8748cba3739f0e",
+     "size": 19829,
+     "type": "image/png"
+    },
+    "ramecek-modry-4x1.png": {
+     "name": "ramecek-modry-4x1.png",
+     "blob": "033b5d785f241ec584eb402518919a30",
+     "size": 18529,
+     "type": "image/png"
+    },
+    "ramecek-modry-6x1.png": {
+     "name": "ramecek-modry-6x1.png",
+     "blob": "d0cdfd9358576c4486d6a4e0f69dbb65",
+     "size": 16516,
+     "type": "image/png"
+    },
+    "ramecek-ocelovy-1x1.png": {
+     "name": "ramecek-ocelovy-1x1.png",
+     "blob": "a3d1d4869d45f89f7fb310c5349c1928",
+     "size": 21142,
+     "type": "image/png"
+    },
+    "ramecek-ocelovy-4x3.png": {
+     "name": "ramecek-ocelovy-4x3.png",
+     "blob": "5688038aad6fa3a825ea9f2b6b18ee60",
+     "size": 25585,
+     "type": "image/png"
+    },
+    "ramecek-ocelovy-16x9.png": {
+     "name": "ramecek-ocelovy-16x9.png",
+     "blob": "76a9fd6902eae9222951d0f65103f832",
+     "size": 22944,
+     "type": "image/png"
+    },
+    "ramecek-ocelovy-2x1.png": {
+     "name": "ramecek-ocelovy-2x1.png",
+     "blob": "59134824b2ea1e02c57dd4ceeff2e13d",
+     "size": 22094,
+     "type": "image/png"
+    },
+    "ramecek-ocelovy-3x1.png": {
+     "name": "ramecek-ocelovy-3x1.png",
+     "blob": "e6f4525be46d95577cfbce4d7c8eb4cf",
+     "size": 19759,
+     "type": "image/png"
+    },
+    "ramecek-ocelovy-4x1.png": {
+     "name": "ramecek-ocelovy-4x1.png",
+     "blob": "5d8a2b25ca17ebecccf67a1db1d37bee",
+     "size": 18361,
+     "type": "image/png"
+    },
+    "ramecek-ocelovy-6x1.png": {
+     "name": "ramecek-ocelovy-6x1.png",
+     "blob": "e3d4ecfa21886eccc348444c0b078d17",
+     "size": 16406,
+     "type": "image/png"
+    },
+    "ramecek-tmavy-1x1.png": {
+     "name": "ramecek-tmavy-1x1.png",
+     "blob": "1a802f9ae3c99e9dcb8733f06814676e",
+     "size": 32642,
+     "type": "image/png"
+    },
+    "ramecek-tmavy-4x3.png": {
+     "name": "ramecek-tmavy-4x3.png",
+     "blob": "544c3d875a6c76383e567aad6b309885",
+     "size": 37648,
+     "type": "image/png"
+    },
+    "ramecek-tmavy-16x9.png": {
+     "name": "ramecek-tmavy-16x9.png",
+     "blob": "16ea4541fe10ff8da3e3f748a7f92586",
+     "size": 32696,
+     "type": "image/png"
+    },
+    "ramecek-tmavy-2x1.png": {
+     "name": "ramecek-tmavy-2x1.png",
+     "blob": "1c684b620791630b2bb34ab45492c65e",
+     "size": 30913,
+     "type": "image/png"
+    },
+    "ramecek-tmavy-3x1.png": {
+     "name": "ramecek-tmavy-3x1.png",
+     "blob": "19354b8b8a648f49ef6bf7a32b07d517",
+     "size": 26020,
+     "type": "image/png"
+    },
+    "ramecek-tmavy-4x1.png": {
+     "name": "ramecek-tmavy-4x1.png",
+     "blob": "20549f865b3ff892056df177e577498b",
+     "size": 23403,
+     "type": "image/png"
+    },
+    "ramecek-tmavy-6x1.png": {
+     "name": "ramecek-tmavy-6x1.png",
+     "blob": "3dc48e9b54a062a0b42d7fbe1faa6ef8",
+     "size": 20008,
+     "type": "image/png"
+    }
+   }
+  },
+  "Mockupy": {
+   "name": "Mockupy",
+   "tile": "l",
+   "order": [
+    "george-telefon.png",
+    "george-ruka-telefon.png",
+    "george-notebook.png"
+   ],
+   "files": {
+    "george-telefon.png": {
+     "name": "george-telefon.png",
+     "blob": "2bd58b9dec615b3d76fc2d775debc1aa",
+     "size": 254416,
+     "type": "image/png"
+    },
+    "george-ruka-telefon.png": {
+     "name": "george-ruka-telefon.png",
+     "blob": "bb5f803057593349620ab960f99febf4",
+     "size": 1341870,
+     "type": "image/png"
+    },
+    "george-notebook.png": {
+     "name": "george-notebook.png",
+     "blob": "e75119a080ce8aa99be33e2d2957c7fe",
+     "size": 150941,
+     "type": "image/png"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Daniel Rampas",
+  "at": "2026-11-28T12:02:00Z",
+  "via": "Claude (chat)",
+  "note": "3.2: 10 kol auditu s měřením (kontrast ≥ 4,5 : 1 všude, tokeny fill-strong a fill-change, písmo nad limitem, typografie, úklid stylů), oddíl Kontrola kvality"
+ }
+}

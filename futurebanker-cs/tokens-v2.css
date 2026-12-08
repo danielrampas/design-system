@@ -1,0 +1,75 @@
+/* ==========================================================================
+   FutureBanker v2 — hlavní design systém (MAIN, po 10 kolech auditu, 28. 11. 2026)
+   Jediný hlavní systém; FutureBanker Light je archiv. Barvy odvozené z brandu ČS / George.
+   Plochá barva, geometrie George, typografie a linky. Žádné záře, bloby, přechody ani stíny.
+   ========================================================================== */
+:root{
+  /* --- Písmo ---------------------------------------------------------- */
+  --font:"Inter",system-ui,"Segoe UI",Arial,sans-serif;
+  --ff:"cv11","ss03";                 /* jednopatrové a, kulatější tvary */
+  --ff-num:"tnum","cv11";             /* tabulková čísla */
+
+  /* --- Neutrály ------------------------------------------------------- */
+  --white:#ffffff;
+  --ink:#0d1b2a;        /* text 17,4:1 */
+  --ink-2:#44576a;      /* sekundární text 7,5:1 */
+  --ink-3:#5f6f80;      /* metadata, zdroj 5,3:1 — min. 24 px */
+  --line:#d6dfe8;       /* vlasová linka */
+  --line-2:#a9bcce;     /* osa grafu, silnější dělení */
+  --paper:#f3f6fa;      /* jediná plocha pro kartu / lištu */
+  --paper-2:#e7edf4;    /* placeholder fotky, zvýraznění řádku */
+
+  /* --- Pole (barevné plochy s bílým textem a bílým logem) ------------- */
+  --blue:#2870ed;       --blue-shape:#4a8ef0;  --blue-text:#135ee2;  --blue-soft:#e9f1fe;
+  --teal:#017273;       --teal-shape:#02a3a4;  --teal-text:#017273;  --teal-soft:#e3f2f2;
+  --navy:#1c425c;       --navy-shape:#245375;  --navy-text:#1c425c;  --navy-soft:#e6edf3;
+
+  /* --- Signál (jen výhrada / riziko, nikdy dekor) --------------------- */
+  --signal:#b14321;     --signal-soft:#fbe9e1;   /* signál 5,7:1 na bílé; světlá výplň jen pod textem v barvě signálu */
+
+  /* --- Graf ------------------------------------------------------------ */
+  /* Datové prvky (sloupec, pruh, osa) min. 3:1 proti bílé (WCAG 1.4.11) */
+  --chart-1:#2870ed;    /* aktuální období 4,5:1 */
+  --chart-2:#017273;    /* druhá řada 5,7:1 */
+  --chart-rest:#7d8fa3; /* minulost / ostatní 3,3:1 */
+  --chart-axis:#7d8fa3;
+
+  /* --- Mřížka slidu 1920 × 1080 --------------------------------------- */
+  --margin:96px; --gutter:32px; --cols:12;   /* sloupec 114,67 px */
+  --top:64px; --bottom:44px;
+
+  /* --- Mezery (8px škála) --------------------------------------------- */
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:40px; --s6:48px; --s8:64px; --s10:80px; --s12:96px;
+
+  /* --- Rádiusy ---------------------------------------------------------- */
+  --r-sm:4px;  /* dlaždice, chip, písmeno kvízu */
+  --r-md:8px;  /* karta, lišta, panel, foto */
+
+  /* --- Typografie tisku: one-pager A4 = 1240 × 1754 px (150 dpi, 1 px = 0,48 pt). Minimum 18 px = 8,6 pt. */
+  --p-title:700 60px/1.04 var(--font);      /* 29 pt */
+  --p-kpi:600 60px/1 var(--font);
+  --p-lead:400 23px/1.45 var(--font);       /* 11 pt */
+  --p-h2:700 28px/1.2 var(--font);          /* 13,4 pt */
+  --p-body:400 21px/1.5 var(--font);        /* 10 pt */
+  --p-label:600 20px/1.3 var(--font);       /* 9,6 pt */
+  --p-small:400 19px/1.4 var(--font);       /* 9,1 pt */
+  --p-meta:600 18px/1.3 var(--font);        /* 8,6 pt — minimum */
+
+  /* --- Typografie slidu (px; pt = px/2). 14 stupňů, nic mezi nimi. -- */
+  --t-hero:600 280px/0.9 var(--font);       /* jedno hero číslo na slide */
+  --t-display:700 144px/1.0 var(--font);    /* statement */
+  --t-section:700 128px/1.0 var(--font);    /* předěl */
+  --t-kpi:600 120px/1 var(--font);          /* KPI číslo */
+  --t-cover:700 116px/1.0 var(--font);      /* titul */
+  --t-title:700 72px/1.08 var(--font);      /* nadpis slidu = závěr */
+  --t-kpi-s:600 72px/1 var(--font);         /* malé KPI, trychtýř */
+  --t-quote:500 64px/1.18 var(--font);      /* citát */
+  --t-title-s:700 56px/1.12 var(--font);    /* nadpis v půlovém panelu (≤ 6 sloupců) */
+  --t-h3:700 40px/1.15 var(--font);         /* nadpis sloupce */
+  --t-lead:400 34px/1.4 var(--font);        /* perex, odpověď kvízu */
+  --t-h4:700 32px/1.25 var(--font);         /* nadpis položky */
+  --t-body:400 32px/1.45 var(--font);       /* text, buňka tabulky, řádek seznamu */
+  --t-label:600 30px/1.3 var(--font);       /* popisek čísla, hodnota vlastnosti, label lišty */
+  --t-small:400 28px/1.42 var(--font);      /* popis pod nadpisem, poznámka */
+  --t-meta:600 24px/1.25 var(--font);       /* kicker, zdroj, štítek, osa grafu — minimum */
+}
