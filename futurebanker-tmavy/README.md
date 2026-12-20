@@ -1,4 +1,6 @@
-# FutureBanker
+# FutureBanker Tmavý
+
+> **FutureBanker Tmavý** je jeden ze tří samostatných design systémů (George výchozí, FutureBanker Tmavý, FutureBanker Světlý; přehled v [`../README.md`](../README.md)). Do 20. 12. 2026 se jmenoval „FutureBanker“ (verze 3.2). Materiály v tomto systému se dělají v režimu **dark** (`data-theme="dark"`); světlý režim popsaný níže zůstává jen kvůli úpravám starších materiálů, nové světlé věci patří do George nebo do FutureBanker Světlý. Než se začne tvořit, AI se zeptá, ve kterém designu. Text níže je beze změny.
 
 Design systém Retail Learning & Development České spořitelny (síť / ČS Future Lab) pro prezentace, one-pagery, záhlaví, thumbnaily a značky projektů. **Jeden systém, dva režimy:** light (výchozí) a dark, se stejnými tokeny, třídami `fb-*` a pravidly. Každý výstup má jeden závěr a jeden další krok.
 

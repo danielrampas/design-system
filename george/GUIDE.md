@@ -1,6 +1,6 @@
-# FutureBanker — pravidla použití
+# George design systém — pravidla použití
 
-**Stav:** tohle je **jediný design systém** FutureBanker pro prezentace, one-pagery, thumbnaily, záhlaví a bannery Retail Education (síť / ČS Future Lab). Už obsahuje vylepšení a rozhodnutí D1–D7 z 28. 11. 2026. Jiný souběžný systém se nepoužívá. Nové materiály se dělají jen podle tohohle průvodce.
+**Stav:** George design systém (do 20. 12. 2026 „FutureBanker v2“ nebo „FutureBanker ČS“) je **výchozí** ze tří samostatných design systémů pro prezentace, one-pagery, thumbnaily, záhlaví a bannery Retail Education (síť / ČS Future Lab). Další dva jsou **FutureBanker Tmavý** a **FutureBanker Světlý**. **Než se začne tvořit, AI se zeptá, ve kterém designu** materiál chceš (George, FutureBanker Tmavý, nebo FutureBanker Světlý); když odpověď nepřijde, použije George a napíše to. Tenhle průvodce platí pro George. Obsahuje vylepšení a rozhodnutí D1–D8.
 
 Historie změn a měření: `AUDIT-LOG.md`. Přehled souborů: `README.md`.
 
@@ -11,18 +11,19 @@ Historie změn a měření: `AUDIT-LOG.md`. Přehled souborů: `README.md`.
 4. Vymyšlená čísla označ v patičce štítkem **Ukázková data** (`foot(..., ex=True)`).
 5. Před předáním spusť `python3 _generator/kontrola/kontrola.py` — musí projít 14/14 (sekce 13).
 
-## 2. Rozhodnutí (28. 11. 2026)
+## 2. Rozhodnutí (28. 11. a 20. 12. 2026)
 Daniel: „Nech to vše jako jeden MAIN návrh. Jednej sám, pokud máš na mě otázku, doporuč nejlepší variantu a tu rovnou udělej.“ Otevřené otázky z kola 2 jsou proto rozhodnuté takto:
 
 | # | Otázka | Rozhodnutí | Proč |
 |---|---|---|---|
-| D1 | v2 jako paralelní návrh, nebo hlavní systém? | **v2 = MAIN.** FutureBanker Light je archiv. Skill `futurebanker-design-system` ukazuje na v2. | Dva živé systémy by vedly ke smíšeným materiálům. v2 prošel 10 koly měření, Light ne. |
+| D1 | v2 jako paralelní návrh, nebo hlavní systém? | **v2 = MAIN.** FutureBanker Light je archiv. Skill `futurebanker-design-system` ukazuje na v2. | Dva živé systémy by vedly ke smíšeným materiálům. v2 prošel 10 koly měření, Light ne. *Překonáno 20. 12. 2026 rozhodnutím D8.* |
 | D2 | Barva podle sekce, nebo podle významu? | **Podle sekce:** modrá úvod a fakta, teal výuka a praxe, navy vedení a data. Význam nese slovo a jediný signál (oranžová = výhrada). | Na slidu zůstane jeden akcent, posluchač ví, kde v materiálu je. Významová trojice barev dělala „duhu“ (audit kolo 1). |
 | D3 | Odvozené barvy a Inter 600 bez schválení brandu? | **Platí.** Teal, navy a tvarové odstíny jsou odvozené z brandových barev a změřené proti WCAG (sekce 4). | Všechny textové páry ≥ 4,5 : 1, datové prvky ≥ 3 : 1. Doporučení: poslat `K1-zaklady` brand týmu ČS na vědomí (neblokuje použití); případná změna odstínu = změna 1 tokenu. |
 | D4 | Jak používat postavy? | **3D objekty George jsou hlavní ilustrace.** Česlav (realistický) jen v obsahu o Česlavovi. Na jedné ploše nikdy postava a 3D objekt zároveň. Stylizovaný bankéř jen jako průvodce adaptací, nikdy vedle Česlava. | Míchání fotorealistické postavy se stylizovaným 3D je nejsilnější „AI“ signál, který zbýval. |
 | D5 | Česlav na černém pozadí? | **Vyříznuto** do průhledného PNG (`assets-v2/postavy/*-pruhledne.png`), originály beze změny. Póza = funkce: portrét citát a úvod, tablet zadání nácviku, zkřížené ruce shrnutí, otevřené dlaně otázka. | Vyříznutí bez lemu ověřené na bílé, paper i teal. Bez nich by šla použít jen jedna póza. |
 | D6 | Logo Future Lab chybí | **Logo Erste Group** zastupuje Future Lab (Daniel 28. 11.). Mark sítě jen v lockupu nebo na thumbnailu. | Až bude logo Future Lab, vymění se soubor, pravidla zůstávají. |
 | D7 | Ukázková data | **Štítek „Ukázková data“** v patičce všude, kde čísla nejsou skutečná. | Vzorové slidy se kopírují; vymyšlené číslo nesmí odejít jako fakt. |
+| D8 | Jeden systém, nebo tři? (20. 12. 2026) | **Tři samostatné systémy:** George (výchozí, tento průvodce), FutureBanker Tmavý a FutureBanker Světlý. Než se začne tvořit, AI se zeptá, ve kterém designu. Přejmenování a úklid, design beze změny; názvy souborů a tříd zůstávají. | Daniel 20. 12. 2026: „Udělej je samostatně. Všechny 3.“, „Výchozí bude George“, „než se začne něco tvořit, tak se má AI zeptat, ve kterém designu to chce udělat“. |
 
 ## 3. Principy
 1. **Jedna myšlenka na plochu.** Titulek je celá věta se závěrem.

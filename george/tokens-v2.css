@@ -1,6 +1,6 @@
 /* ==========================================================================
-   FutureBanker v2 — hlavní design systém (MAIN, po 10 kolech auditu, 28. 11. 2026)
-   Jediný hlavní systém; FutureBanker Light je archiv. Barvy odvozené z brandu ČS / George.
+   George design systém (dřív FutureBanker v2) — výchozí design systém, po 10 kolech auditu 28. 11. 2026
+   Další samostatné systémy: FutureBanker Tmavý a FutureBanker Světlý (20. 12. 2026). Barvy odvozené z brandu ČS / George.
    Plochá barva, geometrie George, typografie a linky. Žádné záře, bloby, přechody ani stíny.
    ========================================================================== */
 :root{

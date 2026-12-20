@@ -1,4 +1,4 @@
-"""Automatická kontrola FutureBanker v2 (MAIN). Spuštění: python3 kontrola.py
+"""Automatická kontrola George design systému (dřív FutureBanker v2). Spuštění: python3 kontrola.py
 Vyrenderuje všechny HTML v layouty/onepagery/formaty/katalog/loga přes headless Chrome (Playwright)
 a ověří pravidla z GUIDE.md. Vrací kód 1, když něco neprojde."""
 import os,sys,re,glob,json,collections

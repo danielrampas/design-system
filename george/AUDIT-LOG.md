@@ -1,5 +1,7 @@
 # FutureBanker v2 — sebeučící audit (10 kol)
 
+> Od 20. 12. 2026 se FutureBanker v2 jmenuje **George design systém**. Audit níže je historický záznam pod původním názvem; „jediný hlavní systém“ nahradilo rozhodnutí D8 (tři samostatné systémy, výchozí George).
+
 28. 11. 2026 · v2 je od tohoto dne **jediný hlavní (MAIN) design systém** pro materiály Retail Education. Původní FutureBanker Light zůstává beze změny jako archiv a reference.
 
 Postup každého kola: zvolit fokus → změřit vyrenderované výstupy (Playwright + headless Chrome, skript `_generator/kontrola/`) a projít PNG okem → opravit → znovu vyrenderovat a ověřit → zapsat pravidlo do `GUIDE.md` (sekce 12, R1–R10). Každé další kolo už pracuje se všemi předchozími pravidly; kontrolní skript je kumuluje, takže se opravené chyby nemůžou vrátit.
