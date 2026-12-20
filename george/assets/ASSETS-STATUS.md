@@ -27,10 +27,10 @@ Porovnání souborů ve složkách `assets/` s manifestem FutureBanker Light.
 - Obnoveno pod původním názvem: 11
 
 ## Bubliny — v tomhle repu nejsou
-Složka `assets/Bubliny/` sem zkopírovaná nebyla. Patří k archivu FutureBanker Light (v manifestu 37 souborů). Originál zůstává ve složce design systému na počítači. Nové materiály podle tohohle systému ji nepoužívají.
+Složka `assets/Bubliny/` sem zkopírovaná nebyla. Patří k systémům FutureBanker Tmavý a Světlý (v manifestu 37 souborů), v tomto repu jsou v `futurebanker-assety/Bubliny/`. Originál zůstává ve složce design systému na počítači. Nové materiály podle tohohle systému ji nepoužívají.
 
 ## Ramecky — v tomhle repu nejsou
-Složka `assets/Ramecky/` sem zkopírovaná nebyla. Patří k archivu FutureBanker Light (v manifestu 21 souborů). Originál zůstává ve složce design systému na počítači. Nové materiály podle tohohle systému ji nepoužívají.
+Složka `assets/Ramecky/` sem zkopírovaná nebyla. Patří k systémům FutureBanker Tmavý a Světlý (v manifestu 21 souborů), v tomto repu jsou v `futurebanker-assety/Ramecky/`. Originál zůstává ve složce design systému na počítači. Nové materiály podle tohohle systému ji nepoužívají.
 
 
 ## Poznámka k logům
@@ -41,4 +41,4 @@ Soubor `assets/Loga/cs-future-lab-bila.png` je v indexu popsaný jako „ČESKÁ
 3D-objekty: kompletní, 121/121 PNG ověřeno podle velikosti z manifest.json.
 
 ## Repo design-system (8. 12. 2026)
-V repu `design-system` jsou složky `Bubliny/` (37) a `Ramecky/` (21) v `archiv/assets/`, stažené z artefaktu „FutureBanker“ a ověřené kontrolním součtem. Aktuální systém je dál nepoužívá.
+V repu `design-system` jsou složky `Bubliny/` (37) a `Ramecky/` (21) v `futurebanker-assety/` (do 20. 12. 2026 `archiv/assets/`), stažené z design systému „FutureBanker“ a ověřené kontrolním součtem. George je nepoužívá.

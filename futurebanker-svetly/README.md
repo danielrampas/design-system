@@ -1,4 +1,6 @@
-# FutureBanker Light
+# FutureBanker Světlý
+
+> **FutureBanker Světlý** je jeden ze tří samostatných design systémů (George výchozí, FutureBanker Tmavý, FutureBanker Světlý; přehled v [`../README.md`](../README.md)). Do 20. 12. 2026 se jmenoval „FutureBanker Light“ (verze 1.13). Zmínky o „tmavém FutureBankeru“ v textu níže odkazují na dnešní FutureBanker Tmavý. Než se začne tvořit, AI se zeptá, ve kterém designu. Text níže je beze změny.
 
 Světlá varianta design systému FutureBanker pro prezentace a vizuály síť / ČS Future Lab (Retail Learning & Development, Česká spořitelna): světlé plátno, tmavý text, jeden závěr a jeden další krok na každém slidu.
 

@@ -1,4 +1,4 @@
-/* FutureBanker v2 (MAIN) — komponenty. Pravidla R1–R10 v GUIDE.md. Vyžaduje tokens-v2.css. Prefix c- = komponenta, s- = kostra slidu. */
+/* George design systém (dřív FutureBanker v2) — komponenty. Pravidla R1–R10 v GUIDE.md. Vyžaduje tokens-v2.css. Prefix c- = komponenta, s- = kostra slidu. */
 *{box-sizing:border-box}
 html,body{margin:0}
 body{font-family:var(--font);font-feature-settings:var(--ff);font-optical-sizing:auto;color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
